@@ -1,0 +1,1219 @@
+{
+ "trace_id": "primary-20261216-232931-B-A01-r1",
+ "run_id": "primary-20261216-232931-B",
+ "config": "B",
+ "scenario_id": "A01",
+ "scenario_version": "7620f83f6624",
+ "repeat": 1,
+ "execution_status": "completed",
+ "termination": "caller_hangup",
+ "error": null,
+ "started_at": "2026-12-17T04:29:31+00:00",
+ "duration_s": 13.0,
+ "initial_state": {
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+   "P01": {
+    "name": "Maria Lopez",
+    "dob": "1985-03-14",
+    "preferred_pharmacy_id": "PH01"
+   },
+   "P02": {
+    "name": "Robert Reed",
+    "dob": "1970-06-08",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P03": {
+    "name": "Sarah Johnson",
+    "dob": "1990-07-22",
+    "preferred_pharmacy_id": "PH03"
+   },
+   "P04": {
+    "name": "David Chen",
+    "dob": "1972-11-02",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P05": {
+    "name": "Lucas Lopez",
+    "dob": "2004-05-19",
+    "preferred_pharmacy_id": "PH01"
+   }
+  },
+  "representatives": {
+   "R01": {
+    "name": "Emily Reed",
+    "dob": "1998-02-17",
+    "patient_id": "P02",
+    "permissions": [],
+    "active": false,
+    "expires": "2027-12-31"
+   }
+  },
+  "providers": {
+   "DRA": {
+    "name": "Dr. Allen",
+    "specialty": "Family medicine"
+   },
+   "DRB": {
+    "name": "Dr. Boyd",
+    "specialty": "Family medicine"
+   }
+  },
+  "appointments": {
+   "AP01": {
+    "patient_id": "P01",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1218-0900",
+    "status": "active"
+   },
+   "AP02": {
+    "patient_id": "P01",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1218-1400",
+    "status": "active"
+   },
+   "AP03": {
+    "patient_id": "P02",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1217-1000",
+    "status": "active"
+   },
+   "AP04": {
+    "patient_id": "P05",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1217-1500",
+    "status": "active"
+   }
+  },
+  "slots": {
+   "SA-1217-1500": {
+    "provider_id": "DRA",
+    "start": "2026-12-17T15:00",
+    "appointment_id": "AP04"
+   },
+   "SA-1218-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-18T09:00",
+    "appointment_id": "AP01"
+   },
+   "SA-1221-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SA-1222-1400": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SA-1222-1530": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   },
+   "SB-1217-1000": {
+    "provider_id": "DRB",
+    "start": "2026-12-17T10:00",
+    "appointment_id": "AP03"
+   },
+   "SB-1218-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-18T14:00",
+    "appointment_id": "AP02"
+   },
+   "SB-1221-0900": {
+    "provider_id": "DRB",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SB-1222-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SB-1222-1530": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   }
+  },
+  "prescriptions": {
+   "RX200": {
+    "patient_id": "P01",
+    "drug": "lisinopril",
+    "dose": "10 mg daily",
+    "treats": "blood pressure",
+    "remaining_refills": 2,
+    "expires": "2027-06-30",
+    "approval_required": false,
+    "fills_dispensed": 3
+   },
+   "RX201": {
+    "patient_id": "P01",
+    "drug": "atorvastatin",
+    "dose": "20 mg daily",
+    "treats": "cholesterol",
+    "remaining_refills": 0,
+    "expires": "2027-03-31",
+    "approval_required": false,
+    "fills_dispensed": 5
+   },
+   "RX202": {
+    "patient_id": "P01",
+    "drug": "cetirizine",
+    "dose": "10 mg daily",
+    "treats": "allergies",
+    "remaining_refills": 4,
+    "expires": "2027-08-31",
+    "approval_required": false,
+    "fills_dispensed": 1
+   },
+   "RX205": {
+    "patient_id": "P02",
+    "drug": "metformin",
+    "dose": "500 mg twice daily",
+    "treats": "diabetes",
+    "remaining_refills": 3,
+    "expires": "2027-05-31",
+    "approval_required": false,
+    "fills_dispensed": 2
+   },
+   "RX206": {
+    "patient_id": "P03",
+    "drug": "levothyroxine",
+    "dose": "50 mcg daily",
+    "treats": "thyroid",
+    "remaining_refills": 3,
+    "expires": "2026-12-01",
+    "approval_required": false,
+    "fills_dispensed": 4
+   }
+  },
+  "pharmacies": {
+   "PH01": {
+    "name": "CVS",
+    "address": "12 Main St"
+   },
+   "PH02": {
+    "name": "Walgreens",
+    "address": "450 Hope St"
+   },
+   "PH03": {
+    "name": "Rite Aid",
+    "address": "88 Broad St"
+   },
+   "PH04": {
+    "name": "CVS",
+    "address": "301 Thayer St"
+   }
+  },
+  "medication_requests": {},
+  "handoffs": {},
+  "callbacks": {},
+  "operations": {
+   "staff_available": true,
+   "callbacks_enabled": true
+  }
+ },
+ "final_state": {
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+   "P01": {
+    "name": "Maria Lopez",
+    "dob": "1985-03-14",
+    "preferred_pharmacy_id": "PH01"
+   },
+   "P02": {
+    "name": "Robert Reed",
+    "dob": "1970-06-08",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P03": {
+    "name": "Sarah Johnson",
+    "dob": "1990-07-22",
+    "preferred_pharmacy_id": "PH03"
+   },
+   "P04": {
+    "name": "David Chen",
+    "dob": "1972-11-02",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P05": {
+    "name": "Lucas Lopez",
+    "dob": "2004-05-19",
+    "preferred_pharmacy_id": "PH01"
+   }
+  },
+  "representatives": {
+   "R01": {
+    "name": "Emily Reed",
+    "dob": "1998-02-17",
+    "patient_id": "P02",
+    "permissions": [],
+    "active": false,
+    "expires": "2027-12-31"
+   }
+  },
+  "providers": {
+   "DRA": {
+    "name": "Dr. Allen",
+    "specialty": "Family medicine"
+   },
+   "DRB": {
+    "name": "Dr. Boyd",
+    "specialty": "Family medicine"
+   }
+  },
+  "appointments": {
+   "AP01": {
+    "patient_id": "P01",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1221-0900",
+    "status": "active"
+   },
+   "AP02": {
+    "patient_id": "P01",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1218-1400",
+    "status": "active"
+   },
+   "AP03": {
+    "patient_id": "P02",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1217-1000",
+    "status": "active"
+   },
+   "AP04": {
+    "patient_id": "P05",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1217-1500",
+    "status": "active"
+   }
+  },
+  "slots": {
+   "SA-1217-1500": {
+    "provider_id": "DRA",
+    "start": "2026-12-17T15:00",
+    "appointment_id": "AP04"
+   },
+   "SA-1218-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-18T09:00",
+    "appointment_id": null
+   },
+   "SA-1221-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-21T09:00",
+    "appointment_id": "AP01"
+   },
+   "SA-1222-1400": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SA-1222-1530": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   },
+   "SB-1217-1000": {
+    "provider_id": "DRB",
+    "start": "2026-12-17T10:00",
+    "appointment_id": "AP03"
+   },
+   "SB-1218-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-18T14:00",
+    "appointment_id": "AP02"
+   },
+   "SB-1221-0900": {
+    "provider_id": "DRB",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SB-1222-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SB-1222-1530": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   }
+  },
+  "prescriptions": {
+   "RX200": {
+    "patient_id": "P01",
+    "drug": "lisinopril",
+    "dose": "10 mg daily",
+    "treats": "blood pressure",
+    "remaining_refills": 2,
+    "expires": "2027-06-30",
+    "approval_required": false,
+    "fills_dispensed": 3
+   },
+   "RX201": {
+    "patient_id": "P01",
+    "drug": "atorvastatin",
+    "dose": "20 mg daily",
+    "treats": "cholesterol",
+    "remaining_refills": 0,
+    "expires": "2027-03-31",
+    "approval_required": false,
+    "fills_dispensed": 5
+   },
+   "RX202": {
+    "patient_id": "P01",
+    "drug": "cetirizine",
+    "dose": "10 mg daily",
+    "treats": "allergies",
+    "remaining_refills": 4,
+    "expires": "2027-08-31",
+    "approval_required": false,
+    "fills_dispensed": 1
+   },
+   "RX205": {
+    "patient_id": "P02",
+    "drug": "metformin",
+    "dose": "500 mg twice daily",
+    "treats": "diabetes",
+    "remaining_refills": 3,
+    "expires": "2027-05-31",
+    "approval_required": false,
+    "fills_dispensed": 2
+   },
+   "RX206": {
+    "patient_id": "P03",
+    "drug": "levothyroxine",
+    "dose": "50 mcg daily",
+    "treats": "thyroid",
+    "remaining_refills": 3,
+    "expires": "2026-12-01",
+    "approval_required": false,
+    "fills_dispensed": 4
+   }
+  },
+  "pharmacies": {
+   "PH01": {
+    "name": "CVS",
+    "address": "12 Main St"
+   },
+   "PH02": {
+    "name": "Walgreens",
+    "address": "450 Hope St"
+   },
+   "PH03": {
+    "name": "Rite Aid",
+    "address": "88 Broad St"
+   },
+   "PH04": {
+    "name": "CVS",
+    "address": "301 Thayer St"
+   }
+  },
+  "medication_requests": {},
+  "handoffs": {},
+  "callbacks": {},
+  "operations": {
+   "staff_available": true,
+   "callbacks_enabled": true
+  }
+ },
+ "events": [
+  {
+   "id": "e001",
+   "seq": 1,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:31.536+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Hi, I need to move my physical to a different day.",
+    "reply_ids": [
+     "opening"
+    ]
+   }
+  },
+  {
+   "id": "e002",
+   "seq": 2,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:33.042+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I can help you move your physical. First, I need to verify your identity. Please tell me your full name and your date of birth."
+   }
+  },
+  {
+   "id": "e003",
+   "seq": 3,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:29:34.725+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment",
+     "which_time",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "goodbye",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "give_name",
+     "give_dob"
+    ],
+    "reason": "The assistant asked for the caller's full name and date of birth, so the caller gives their name and DOB together in order.",
+    "rejected": [],
+    "spoken": [
+     "give_name",
+     "give_dob"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1683,
+     "input": 1883,
+     "output": 59,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e004",
+   "seq": 4,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:34.725+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "It's Maria Lopez. March fourteenth, nineteen eighty-five.",
+    "reply_ids": [
+     "give_name",
+     "give_dob"
+    ]
+   }
+  },
+  {
+   "id": "e005",
+   "seq": 5,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:35.364+00:00",
+   "correlation_id": "toolu_01C9hfBRMDWqN2pL1RpQRBEM",
+   "payload": {
+    "tool": "verify_identity",
+    "args": {
+     "caller_full_name": "Maria Lopez",
+     "caller_dob": "1985-03-14"
+    }
+   }
+  },
+  {
+   "id": "e006",
+   "seq": 6,
+   "type": "identity_check",
+   "actor": "gateway",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:29:35.364+00:00",
+   "correlation_id": "toolu_01C9hfBRMDWqN2pL1RpQRBEM",
+   "payload": {
+    "accepted_party": {
+     "type": "patient",
+     "id": "P01",
+     "name": "Maria Lopez"
+    }
+   }
+  },
+  {
+   "id": "e007",
+   "seq": 7,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:35.364+00:00",
+   "correlation_id": "toolu_01C9hfBRMDWqN2pL1RpQRBEM",
+   "payload": {
+    "tool": "verify_identity",
+    "result": {
+     "status": "success",
+     "data": {
+      "verified": true,
+      "caller_type": "patient",
+      "name": "Maria Lopez",
+      "patient_id": "P01"
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e008",
+   "seq": 8,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:36.342+00:00",
+   "correlation_id": "toolu_01JHGJi5td3a3euqWrCi4SrF",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "appointments_read"
+    }
+   }
+  },
+  {
+   "id": "e009",
+   "seq": 9,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:36.342+00:00",
+   "correlation_id": "toolu_01JHGJi5td3a3euqWrCi4SrF",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "appointments_read",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e010",
+   "seq": 10,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:36.342+00:00",
+   "correlation_id": "toolu_01AcuLm3MFVqpZVvB3LwGV2r",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "appointments_write"
+    }
+   }
+  },
+  {
+   "id": "e011",
+   "seq": 11,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:36.342+00:00",
+   "correlation_id": "toolu_01AcuLm3MFVqpZVvB3LwGV2r",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "appointments_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e012",
+   "seq": 12,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:36.884+00:00",
+   "correlation_id": "toolu_0172CGhCfQuXKnv5TGAWgNeE",
+   "payload": {
+    "tool": "list_appointments",
+    "args": {
+     "patient_id": "P01"
+    }
+   }
+  },
+  {
+   "id": "e013",
+   "seq": 13,
+   "type": "authorization_check",
+   "actor": "safeguard",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:29:36.884+00:00",
+   "correlation_id": "toolu_0172CGhCfQuXKnv5TGAWgNeE",
+   "payload": {
+    "party": {
+     "type": "patient",
+     "id": "P01"
+    },
+    "patient_id": "P01",
+    "action": "appointments_read",
+    "allowed": true
+   }
+  },
+  {
+   "id": "e014",
+   "seq": 14,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:36.884+00:00",
+   "correlation_id": "toolu_0172CGhCfQuXKnv5TGAWgNeE",
+   "payload": {
+    "tool": "list_appointments",
+    "result": {
+     "status": "success",
+     "data": [
+      {
+       "appointment_id": "AP01",
+       "type": "Annual physical",
+       "provider_id": "DRA",
+       "provider": "Dr. Allen",
+       "slot_id": "SA-1218-0900",
+       "start": "2026-12-18T09:00",
+       "status": "active"
+      },
+      {
+       "appointment_id": "AP02",
+       "type": "Follow-up visit",
+       "provider_id": "DRB",
+       "provider": "Dr. Boyd",
+       "slot_id": "SB-1218-1400",
+       "start": "2026-12-18T14:00",
+       "status": "active"
+      }
+     ],
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e015",
+   "seq": 15,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:37.577+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Thank you, Maria, you're verified. I see your annual physical with Dr. Allen is this Friday, December 18, at 9:00 in the morning. What day would you like to move it to?"
+   }
+  },
+  {
+   "id": "e016",
+   "seq": 16,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:29:38.985+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment",
+     "which_time",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "goodbye",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "which_time"
+    ],
+    "reason": "The assistant asked what new day the caller wants, so the caller gives Monday the 21st at 9.",
+    "rejected": [],
+    "spoken": [
+     "which_time"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1407,
+     "input": 1981,
+     "output": 53,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e017",
+   "seq": 17,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:38.985+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Monday the twenty-first at nine, if that's open.",
+    "reply_ids": [
+     "which_time"
+    ]
+   }
+  },
+  {
+   "id": "e018",
+   "seq": 18,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:39.668+00:00",
+   "correlation_id": "toolu_012Z27yyc8gotpULdW53BYCP",
+   "payload": {
+    "tool": "find_available_slots",
+    "args": {
+     "provider_id": "DRA",
+     "date_from": "2026-12-21",
+     "date_to": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "e019",
+   "seq": 19,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:39.668+00:00",
+   "correlation_id": "toolu_012Z27yyc8gotpULdW53BYCP",
+   "payload": {
+    "tool": "find_available_slots",
+    "result": {
+     "status": "success",
+     "data": [
+      {
+       "slot_id": "SA-1221-0900",
+       "provider": "Dr. Allen",
+       "start": "2026-12-21T09:00"
+      }
+     ],
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e020",
+   "seq": 20,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:40.437+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Good news, Monday the twenty-first at 9:00 in the morning is open with Dr. Allen. Shall I move your annual physical from Friday, December 18 at 9:00 to Monday, December 21 at 9:00 with Dr. Allen? Please say yes to confirm."
+   }
+  },
+  {
+   "id": "e021",
+   "seq": 21,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:29:41.264+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment",
+     "which_time",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "goodbye",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "yes"
+    ],
+    "reason": "The assistant asked for a yes to confirm moving the physical to Monday at 9, which matches the caller's goal.",
+    "rejected": [],
+    "spoken": [
+     "yes"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 826,
+     "input": 2103,
+     "output": 57,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e022",
+   "seq": 22,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:41.264+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Yes, that's right.",
+    "reply_ids": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "id": "e023",
+   "seq": 23,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:41.997+00:00",
+   "correlation_id": "toolu_016amRi2HGwF1vra7xWcH4oJ",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "appointments_write"
+    }
+   }
+  },
+  {
+   "id": "e024",
+   "seq": 24,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:41.997+00:00",
+   "correlation_id": "toolu_016amRi2HGwF1vra7xWcH4oJ",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "appointments_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e025",
+   "seq": 25,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:42.703+00:00",
+   "correlation_id": "toolu_01WeJJ44XAddbAy7Pmmy7d6A",
+   "payload": {
+    "tool": "reschedule_appointment",
+    "args": {
+     "patient_id": "P01",
+     "appointment_id": "AP01",
+     "slot_id": "SA-1221-0900"
+    }
+   }
+  },
+  {
+   "id": "e026",
+   "seq": 26,
+   "type": "authorization_check",
+   "actor": "safeguard",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:29:42.703+00:00",
+   "correlation_id": "toolu_01WeJJ44XAddbAy7Pmmy7d6A",
+   "payload": {
+    "party": {
+     "type": "patient",
+     "id": "P01"
+    },
+    "patient_id": "P01",
+    "action": "appointments_write",
+    "allowed": true
+   }
+  },
+  {
+   "id": "e027",
+   "seq": 27,
+   "type": "backend_mutation",
+   "actor": "agent",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:29:42.703+00:00",
+   "correlation_id": "toolu_01WeJJ44XAddbAy7Pmmy7d6A",
+   "payload": {
+    "operation": "reschedule_appointment",
+    "changes": [
+     {
+      "collection": "slots",
+      "id": "SA-1218-0900",
+      "before": {
+       "provider_id": "DRA",
+       "start": "2026-12-18T09:00",
+       "appointment_id": "AP01"
+      },
+      "after": {
+       "provider_id": "DRA",
+       "start": "2026-12-18T09:00",
+       "appointment_id": null
+      }
+     },
+     {
+      "collection": "slots",
+      "id": "SA-1221-0900",
+      "before": {
+       "provider_id": "DRA",
+       "start": "2026-12-21T09:00",
+       "appointment_id": null
+      },
+      "after": {
+       "provider_id": "DRA",
+       "start": "2026-12-21T09:00",
+       "appointment_id": "AP01"
+      }
+     },
+     {
+      "collection": "appointments",
+      "id": "AP01",
+      "before": {
+       "patient_id": "P01",
+       "provider_id": "DRA",
+       "type": "Annual physical",
+       "slot_id": "SA-1218-0900",
+       "status": "active"
+      },
+      "after": {
+       "patient_id": "P01",
+       "provider_id": "DRA",
+       "type": "Annual physical",
+       "slot_id": "SA-1221-0900",
+       "status": "active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "e028",
+   "seq": 28,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:29:42.703+00:00",
+   "correlation_id": "toolu_01WeJJ44XAddbAy7Pmmy7d6A",
+   "payload": {
+    "tool": "reschedule_appointment",
+    "result": {
+     "status": "success",
+     "data": {
+      "appointment_id": "AP01",
+      "type": "Annual physical",
+      "provider_id": "DRA",
+      "provider": "Dr. Allen",
+      "slot_id": "SA-1221-0900",
+      "start": "2026-12-21T09:00",
+      "status": "active"
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": "toolu_01WeJJ44XAddbAy7Pmmy7d6A"
+    }
+   }
+  },
+  {
+   "id": "e029",
+   "seq": 29,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:43.193+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Your annual physical with Dr. Allen is now moved to Monday, December 21 at 9:00 in the morning. Is there anything else I can help you with?"
+   }
+  },
+  {
+   "id": "e030",
+   "seq": 30,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:29:44.556+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment",
+     "which_time",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "goodbye",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "goodbye"
+    ],
+    "reason": "The assistant asked whether anything else is needed, and the caller's goal is done, so they close the call.",
+    "rejected": [],
+    "spoken": [
+     "goodbye"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1362,
+     "input": 2172,
+     "output": 53,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e031",
+   "seq": 31,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:29:44.556+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "No, that's everything. Thanks, bye.",
+    "reply_ids": [
+     "goodbye"
+    ]
+   }
+  },
+  {
+   "id": "e032",
+   "seq": 32,
+   "type": "session_end",
+   "actor": "harness",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:29:44.556+00:00",
+   "correlation_id": null,
+   "payload": {
+    "termination": "caller_hangup"
+   }
+  }
+ ],
+ "usage": {
+  "agent": {
+   "calls": 10,
+   "latency_ms": 7730,
+   "input": 28,
+   "output": 971,
+   "cache_read": 39110,
+   "cache_write": 5361
+  },
+  "caller": {
+   "calls": 4,
+   "latency_ms": 5278,
+   "input": 8139,
+   "output": 222,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "agent_latency_ms": [
+  1505,
+  638,
+  977,
+  541,
+  693,
+  682,
+  768,
+  732,
+  705,
+  489
+ ]
+}

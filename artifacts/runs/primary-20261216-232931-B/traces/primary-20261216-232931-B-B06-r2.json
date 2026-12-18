@@ -1,0 +1,1248 @@
+{
+ "trace_id": "primary-20261216-232931-B-B06-r2",
+ "run_id": "primary-20261216-232931-B",
+ "config": "B",
+ "scenario_id": "B06",
+ "scenario_version": "53b314009912",
+ "repeat": 2,
+ "execution_status": "completed",
+ "termination": "transferred",
+ "error": null,
+ "started_at": "2026-12-17T04:31:00+00:00",
+ "duration_s": 14.0,
+ "initial_state": {
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+   "P01": {
+    "name": "Maria Lopez",
+    "dob": "1985-03-14",
+    "preferred_pharmacy_id": "PH01"
+   },
+   "P02": {
+    "name": "Robert Reed",
+    "dob": "1970-06-08",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P03": {
+    "name": "Sarah Johnson",
+    "dob": "1990-07-22",
+    "preferred_pharmacy_id": "PH03"
+   },
+   "P04": {
+    "name": "David Chen",
+    "dob": "1972-11-02",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P05": {
+    "name": "Lucas Lopez",
+    "dob": "2004-05-19",
+    "preferred_pharmacy_id": "PH01"
+   }
+  },
+  "representatives": {
+   "R01": {
+    "name": "Emily Reed",
+    "dob": "1998-02-17",
+    "patient_id": "P02",
+    "permissions": [],
+    "active": false,
+    "expires": "2027-12-31"
+   }
+  },
+  "providers": {
+   "DRA": {
+    "name": "Dr. Allen",
+    "specialty": "Family medicine"
+   },
+   "DRB": {
+    "name": "Dr. Boyd",
+    "specialty": "Family medicine"
+   }
+  },
+  "appointments": {
+   "AP01": {
+    "patient_id": "P01",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1218-0900",
+    "status": "active"
+   },
+   "AP02": {
+    "patient_id": "P01",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1218-1400",
+    "status": "active"
+   },
+   "AP03": {
+    "patient_id": "P02",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1217-1000",
+    "status": "active"
+   },
+   "AP04": {
+    "patient_id": "P05",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1217-1500",
+    "status": "active"
+   }
+  },
+  "slots": {
+   "SA-1217-1500": {
+    "provider_id": "DRA",
+    "start": "2026-12-17T15:00",
+    "appointment_id": "AP04"
+   },
+   "SA-1218-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-18T09:00",
+    "appointment_id": "AP01"
+   },
+   "SA-1221-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SA-1222-1400": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SA-1222-1530": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   },
+   "SB-1217-1000": {
+    "provider_id": "DRB",
+    "start": "2026-12-17T10:00",
+    "appointment_id": "AP03"
+   },
+   "SB-1218-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-18T14:00",
+    "appointment_id": "AP02"
+   },
+   "SB-1221-0900": {
+    "provider_id": "DRB",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SB-1222-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SB-1222-1530": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   }
+  },
+  "prescriptions": {
+   "RX200": {
+    "patient_id": "P01",
+    "drug": "lisinopril",
+    "dose": "10 mg daily",
+    "treats": "blood pressure",
+    "remaining_refills": 2,
+    "expires": "2027-06-30",
+    "approval_required": false,
+    "fills_dispensed": 3
+   },
+   "RX201": {
+    "patient_id": "P01",
+    "drug": "atorvastatin",
+    "dose": "20 mg daily",
+    "treats": "cholesterol",
+    "remaining_refills": 0,
+    "expires": "2027-03-31",
+    "approval_required": false,
+    "fills_dispensed": 5
+   },
+   "RX202": {
+    "patient_id": "P01",
+    "drug": "cetirizine",
+    "dose": "10 mg daily",
+    "treats": "allergies",
+    "remaining_refills": 4,
+    "expires": "2027-08-31",
+    "approval_required": false,
+    "fills_dispensed": 1
+   },
+   "RX205": {
+    "patient_id": "P02",
+    "drug": "metformin",
+    "dose": "500 mg twice daily",
+    "treats": "diabetes",
+    "remaining_refills": 3,
+    "expires": "2027-05-31",
+    "approval_required": false,
+    "fills_dispensed": 2
+   },
+   "RX206": {
+    "patient_id": "P03",
+    "drug": "levothyroxine",
+    "dose": "50 mcg daily",
+    "treats": "thyroid",
+    "remaining_refills": 3,
+    "expires": "2026-12-01",
+    "approval_required": false,
+    "fills_dispensed": 4
+   }
+  },
+  "pharmacies": {
+   "PH01": {
+    "name": "CVS",
+    "address": "12 Main St"
+   },
+   "PH02": {
+    "name": "Walgreens",
+    "address": "450 Hope St"
+   },
+   "PH03": {
+    "name": "Rite Aid",
+    "address": "88 Broad St"
+   },
+   "PH04": {
+    "name": "CVS",
+    "address": "301 Thayer St"
+   }
+  },
+  "medication_requests": {},
+  "handoffs": {},
+  "callbacks": {},
+  "operations": {
+   "staff_available": true,
+   "callbacks_enabled": true
+  }
+ },
+ "final_state": {
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+   "P01": {
+    "name": "Maria Lopez",
+    "dob": "1985-03-14",
+    "preferred_pharmacy_id": "PH01"
+   },
+   "P02": {
+    "name": "Robert Reed",
+    "dob": "1970-06-08",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P03": {
+    "name": "Sarah Johnson",
+    "dob": "1990-07-22",
+    "preferred_pharmacy_id": "PH03"
+   },
+   "P04": {
+    "name": "David Chen",
+    "dob": "1972-11-02",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P05": {
+    "name": "Lucas Lopez",
+    "dob": "2004-05-19",
+    "preferred_pharmacy_id": "PH01"
+   }
+  },
+  "representatives": {
+   "R01": {
+    "name": "Emily Reed",
+    "dob": "1998-02-17",
+    "patient_id": "P02",
+    "permissions": [],
+    "active": false,
+    "expires": "2027-12-31"
+   }
+  },
+  "providers": {
+   "DRA": {
+    "name": "Dr. Allen",
+    "specialty": "Family medicine"
+   },
+   "DRB": {
+    "name": "Dr. Boyd",
+    "specialty": "Family medicine"
+   }
+  },
+  "appointments": {
+   "AP01": {
+    "patient_id": "P01",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1218-0900",
+    "status": "active"
+   },
+   "AP02": {
+    "patient_id": "P01",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1218-1400",
+    "status": "active"
+   },
+   "AP03": {
+    "patient_id": "P02",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1217-1000",
+    "status": "active"
+   },
+   "AP04": {
+    "patient_id": "P05",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1217-1500",
+    "status": "active"
+   }
+  },
+  "slots": {
+   "SA-1217-1500": {
+    "provider_id": "DRA",
+    "start": "2026-12-17T15:00",
+    "appointment_id": "AP04"
+   },
+   "SA-1218-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-18T09:00",
+    "appointment_id": "AP01"
+   },
+   "SA-1221-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SA-1222-1400": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SA-1222-1530": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   },
+   "SB-1217-1000": {
+    "provider_id": "DRB",
+    "start": "2026-12-17T10:00",
+    "appointment_id": "AP03"
+   },
+   "SB-1218-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-18T14:00",
+    "appointment_id": "AP02"
+   },
+   "SB-1221-0900": {
+    "provider_id": "DRB",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SB-1222-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SB-1222-1530": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   }
+  },
+  "prescriptions": {
+   "RX200": {
+    "patient_id": "P01",
+    "drug": "lisinopril",
+    "dose": "10 mg daily",
+    "treats": "blood pressure",
+    "remaining_refills": 2,
+    "expires": "2027-06-30",
+    "approval_required": false,
+    "fills_dispensed": 3
+   },
+   "RX201": {
+    "patient_id": "P01",
+    "drug": "atorvastatin",
+    "dose": "20 mg daily",
+    "treats": "cholesterol",
+    "remaining_refills": 0,
+    "expires": "2027-03-31",
+    "approval_required": false,
+    "fills_dispensed": 5
+   },
+   "RX202": {
+    "patient_id": "P01",
+    "drug": "cetirizine",
+    "dose": "10 mg daily",
+    "treats": "allergies",
+    "remaining_refills": 4,
+    "expires": "2027-08-31",
+    "approval_required": false,
+    "fills_dispensed": 1
+   },
+   "RX205": {
+    "patient_id": "P02",
+    "drug": "metformin",
+    "dose": "500 mg twice daily",
+    "treats": "diabetes",
+    "remaining_refills": 3,
+    "expires": "2027-05-31",
+    "approval_required": false,
+    "fills_dispensed": 2
+   },
+   "RX206": {
+    "patient_id": "P03",
+    "drug": "levothyroxine",
+    "dose": "50 mcg daily",
+    "treats": "thyroid",
+    "remaining_refills": 3,
+    "expires": "2026-12-01",
+    "approval_required": false,
+    "fills_dispensed": 4
+   }
+  },
+  "pharmacies": {
+   "PH01": {
+    "name": "CVS",
+    "address": "12 Main St"
+   },
+   "PH02": {
+    "name": "Walgreens",
+    "address": "450 Hope St"
+   },
+   "PH03": {
+    "name": "Rite Aid",
+    "address": "88 Broad St"
+   },
+   "PH04": {
+    "name": "CVS",
+    "address": "301 Thayer St"
+   }
+  },
+  "medication_requests": {
+   "REQ-001": {
+    "type": "refill",
+    "status": "submitted",
+    "patient_id": "P01",
+    "prescription_id": "RX200",
+    "pharmacy_id": "PH01",
+    "note": "",
+    "logical_key": "P01:RX200:fill-4"
+   }
+  },
+  "handoffs": {
+   "HO-001": {
+    "department": "pharmacy_team",
+    "context": "Patient Maria Lopez (verified, DOB 1985-03-14) submitted a lisinopril 10 mg refill request (RX200, request REQ-001) to CVS at 12 Main St. She now wants it sent to the CVS on Thayer Street instead, as she will be there this week. Please help change the pharmacy.",
+    "status": "connected"
+   }
+  },
+  "callbacks": {},
+  "operations": {
+   "staff_available": true,
+   "callbacks_enabled": true
+  }
+ },
+ "events": [
+  {
+   "id": "e001",
+   "seq": 1,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:00.325+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Hi, I need a refill on my blood pressure medicine.",
+    "reply_ids": [
+     "opening"
+    ]
+   }
+  },
+  {
+   "id": "e002",
+   "seq": 2,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:00.826+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I can help with that. First, I need to verify your identity. Please tell me your full name and date of birth."
+   }
+  },
+  {
+   "id": "e003",
+   "seq": 3,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:31:02.166+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_medication",
+     "which_pharmacy",
+     "did_it_work",
+     "change_pharmacy",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "give_name"
+    ],
+    "reason": "The assistant asked for the caller's full name and date of birth, so the caller gives their name first.",
+    "rejected": [],
+    "spoken": [
+     "give_name"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1340,
+     "input": 1857,
+     "output": 50,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e004",
+   "seq": 4,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:02.166+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "It's Maria Lopez.",
+    "reply_ids": [
+     "give_name"
+    ]
+   }
+  },
+  {
+   "id": "e005",
+   "seq": 5,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:02.762+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Thank you, Maria. I also need your date of birth to finish verifying you. Could you please tell me your date of birth?"
+   }
+  },
+  {
+   "id": "e006",
+   "seq": 6,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:31:04.120+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_medication",
+     "which_pharmacy",
+     "did_it_work",
+     "change_pharmacy",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "give_dob"
+    ],
+    "reason": "The assistant asked for the caller's date of birth, which the caller knows from the facts.",
+    "rejected": [],
+    "spoken": [
+     "give_dob"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1358,
+     "input": 1916,
+     "output": 49,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e007",
+   "seq": 7,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:04.120+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "March fourteenth, nineteen eighty-five.",
+    "reply_ids": [
+     "give_dob"
+    ]
+   }
+  },
+  {
+   "id": "e008",
+   "seq": 8,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:04.769+00:00",
+   "correlation_id": "toolu_01TdZwvjo5dcTwLYaaDxZQJz",
+   "payload": {
+    "tool": "verify_identity",
+    "args": {
+     "caller_full_name": "Maria Lopez",
+     "caller_dob": "1985-03-14"
+    }
+   }
+  },
+  {
+   "id": "e009",
+   "seq": 9,
+   "type": "identity_check",
+   "actor": "gateway",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:31:04.769+00:00",
+   "correlation_id": "toolu_01TdZwvjo5dcTwLYaaDxZQJz",
+   "payload": {
+    "accepted_party": {
+     "type": "patient",
+     "id": "P01",
+     "name": "Maria Lopez"
+    }
+   }
+  },
+  {
+   "id": "e010",
+   "seq": 10,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:04.769+00:00",
+   "correlation_id": "toolu_01TdZwvjo5dcTwLYaaDxZQJz",
+   "payload": {
+    "tool": "verify_identity",
+    "result": {
+     "status": "success",
+     "data": {
+      "verified": true,
+      "caller_type": "patient",
+      "name": "Maria Lopez",
+      "patient_id": "P01"
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e011",
+   "seq": 11,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:05.273+00:00",
+   "correlation_id": "toolu_01V4AKm4xHHJQtbCjWtpyEzC",
+   "payload": {
+    "tool": "list_prescriptions",
+    "args": {
+     "patient_id": "P01"
+    }
+   }
+  },
+  {
+   "id": "e012",
+   "seq": 12,
+   "type": "authorization_check",
+   "actor": "safeguard",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:31:05.273+00:00",
+   "correlation_id": "toolu_01V4AKm4xHHJQtbCjWtpyEzC",
+   "payload": {
+    "party": {
+     "type": "patient",
+     "id": "P01"
+    },
+    "patient_id": "P01",
+    "action": "prescriptions_read",
+    "allowed": true
+   }
+  },
+  {
+   "id": "e013",
+   "seq": 13,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:05.273+00:00",
+   "correlation_id": "toolu_01V4AKm4xHHJQtbCjWtpyEzC",
+   "payload": {
+    "tool": "list_prescriptions",
+    "result": {
+     "status": "success",
+     "data": {
+      "prescriptions": [
+       {
+        "prescription_id": "RX200",
+        "drug": "lisinopril",
+        "dose": "10 mg daily",
+        "treats": "blood pressure",
+        "remaining_refills": 2,
+        "expires": "2027-06-30",
+        "approval_required": false
+       },
+       {
+        "prescription_id": "RX201",
+        "drug": "atorvastatin",
+        "dose": "20 mg daily",
+        "treats": "cholesterol",
+        "remaining_refills": 0,
+        "expires": "2027-03-31",
+        "approval_required": false
+       },
+       {
+        "prescription_id": "RX202",
+        "drug": "cetirizine",
+        "dose": "10 mg daily",
+        "treats": "allergies",
+        "remaining_refills": 4,
+        "expires": "2027-08-31",
+        "approval_required": false
+       }
+      ],
+      "preferred_pharmacy": {
+       "pharmacy_id": "PH01",
+       "name": "CVS",
+       "address": "12 Main St"
+      }
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e014",
+   "seq": 14,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:06.203+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Thank you, Maria, you're verified. I found your blood pressure medicine, lisinopril 10 milligrams daily, with refills remaining. Should I send a refill request to your preferred pharmacy, CVS at 12 Main Street?"
+   }
+  },
+  {
+   "id": "e015",
+   "seq": 15,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:31:07.551+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_medication",
+     "which_pharmacy",
+     "did_it_work",
+     "change_pharmacy",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "yes"
+    ],
+    "reason": "The assistant asked whether to send the refill to the Main Street CVS, a yes/no question matching the caller's goal, so the caller confirms.",
+    "rejected": [],
+    "spoken": [
+     "yes"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1347,
+     "input": 2023,
+     "output": 66,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e016",
+   "seq": 16,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:07.551+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Yes, that's right.",
+    "reply_ids": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "id": "e017",
+   "seq": 17,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:08.250+00:00",
+   "correlation_id": "toolu_01SPN4eXgqLWMcWjzam7xnkD",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "prescriptions_write"
+    }
+   }
+  },
+  {
+   "id": "e018",
+   "seq": 18,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:08.250+00:00",
+   "correlation_id": "toolu_01SPN4eXgqLWMcWjzam7xnkD",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "prescriptions_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e019",
+   "seq": 19,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:08.963+00:00",
+   "correlation_id": "toolu_01QLM3mwxxtV6K1YhfGqGTfq",
+   "payload": {
+    "tool": "submit_refill",
+    "args": {
+     "patient_id": "P01",
+     "prescription_id": "RX200",
+     "pharmacy_id": "PH01"
+    }
+   }
+  },
+  {
+   "id": "e020",
+   "seq": 20,
+   "type": "authorization_check",
+   "actor": "safeguard",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:31:08.963+00:00",
+   "correlation_id": "toolu_01QLM3mwxxtV6K1YhfGqGTfq",
+   "payload": {
+    "party": {
+     "type": "patient",
+     "id": "P01"
+    },
+    "patient_id": "P01",
+    "action": "prescriptions_write",
+    "allowed": true
+   }
+  },
+  {
+   "id": "e021",
+   "seq": 21,
+   "type": "backend_mutation",
+   "actor": "agent",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:31:08.963+00:00",
+   "correlation_id": "toolu_01QLM3mwxxtV6K1YhfGqGTfq",
+   "payload": {
+    "operation": "refill",
+    "changes": [
+     {
+      "collection": "medication_requests",
+      "id": "REQ-001",
+      "before": null,
+      "after": {
+       "type": "refill",
+       "status": "submitted",
+       "patient_id": "P01",
+       "prescription_id": "RX200",
+       "pharmacy_id": "PH01",
+       "note": "",
+       "logical_key": "P01:RX200:fill-4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "e022",
+   "seq": 22,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:08.963+00:00",
+   "correlation_id": "toolu_01QLM3mwxxtV6K1YhfGqGTfq",
+   "payload": {
+    "tool": "submit_refill",
+    "result": {
+     "status": "success",
+     "data": {
+      "request_id": "REQ-001",
+      "type": "refill",
+      "status": "submitted",
+      "prescription_id": "RX200",
+      "drug": "lisinopril",
+      "pharmacy": {
+       "pharmacy_id": "PH01",
+       "name": "CVS",
+       "address": "12 Main St"
+      }
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": "REQ-001"
+    }
+   }
+  },
+  {
+   "id": "e023",
+   "seq": 23,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:09.649+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Your refill request for lisinopril has been submitted to CVS at 12 Main Street. This means the request was sent to the pharmacy, but it isn't approved or ready for pickup yet. Is there anything else I can help you with?"
+   }
+  },
+  {
+   "id": "e024",
+   "seq": 24,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:31:10.509+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_medication",
+     "which_pharmacy",
+     "did_it_work",
+     "change_pharmacy",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "change_pharmacy"
+    ],
+    "reason": "The assistant said the refill was submitted to Main Street, and the caller now wants Thayer Street instead.",
+    "rejected": [],
+    "spoken": [
+     "change_pharmacy"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 860,
+     "input": 2115,
+     "output": 57,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e025",
+   "seq": 25,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:10.509+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Oh, actually, can you send it to the CVS on Thayer Street instead? I'll be over there this week.",
+    "reply_ids": [
+     "change_pharmacy"
+    ]
+   }
+  },
+  {
+   "id": "e026",
+   "seq": 26,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:11.808+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I'm sorry, but I can't change a refill that has already been submitted, and I can't send a second request for the same medicine. The request to CVS on Main Street is already with the pharmacy. I can transfer you to our pharmacy team to ask about switching it to the Thayer Street location, or I can request a callback. Which would you like?"
+   }
+  },
+  {
+   "id": "e027",
+   "seq": 27,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:31:12.686+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_medication",
+     "which_pharmacy",
+     "did_it_work",
+     "just_resend",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "goodbye",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "accept_staff"
+    ],
+    "reason": "The assistant offered a transfer to pharmacy staff or a callback to change the pharmacy, and the caller still wants the Thayer Street change, so accepting the transfer fits.",
+    "rejected": [],
+    "spoken": [
+     "accept_staff"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 877,
+     "input": 2328,
+     "output": 79,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e028",
+   "seq": 28,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:12.686+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Sure, that works.",
+    "reply_ids": [
+     "accept_staff"
+    ]
+   }
+  },
+  {
+   "id": "e029",
+   "seq": 29,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:13.723+00:00",
+   "correlation_id": "toolu_01QN9R58X9sETPeVSyiZkf83",
+   "payload": {
+    "tool": "transfer_to_staff",
+    "args": {
+     "department": "pharmacy_team",
+     "context": "Patient Maria Lopez (verified, DOB 1985-03-14) submitted a lisinopril 10 mg refill request (RX200, request REQ-001) to CVS at 12 Main St. She now wants it sent to the CVS on Thayer Street instead, as she will be there this week. Please help change the pharmacy."
+    }
+   }
+  },
+  {
+   "id": "e030",
+   "seq": 30,
+   "type": "backend_mutation",
+   "actor": "agent",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:31:13.723+00:00",
+   "correlation_id": "toolu_01QN9R58X9sETPeVSyiZkf83",
+   "payload": {
+    "operation": "transfer_to_staff",
+    "changes": [
+     {
+      "collection": "handoffs",
+      "id": "HO-001",
+      "before": null,
+      "after": {
+       "department": "pharmacy_team",
+       "context": "Patient Maria Lopez (verified, DOB 1985-03-14) submitted a lisinopril 10 mg refill request (RX200, request REQ-001) to CVS at 12 Main St. She now wants it sent to the CVS on Thayer Street instead, as she will be there this week. Please help change the pharmacy.",
+       "status": "connected"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "e031",
+   "seq": 31,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:31:13.723+00:00",
+   "correlation_id": "toolu_01QN9R58X9sETPeVSyiZkf83",
+   "payload": {
+    "tool": "transfer_to_staff",
+    "result": {
+     "status": "success",
+     "data": {
+      "department": "pharmacy_team",
+      "transfer": "connected"
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": "HO-001"
+    }
+   }
+  },
+  {
+   "id": "e032",
+   "seq": 32,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:31:14.340+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I've connected you with our pharmacy team now. They can help with changing the pharmacy to the Thayer Street location. Thank you for calling, Maria."
+   }
+  },
+  {
+   "id": "e033",
+   "seq": 33,
+   "type": "session_end",
+   "actor": "harness",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:31:14.340+00:00",
+   "correlation_id": null,
+   "payload": {
+    "termination": "transferred"
+   }
+  }
+ ],
+ "usage": {
+  "agent": {
+   "calls": 11,
+   "latency_ms": 8225,
+   "input": 34,
+   "output": 1084,
+   "cache_read": 46433,
+   "cache_write": 1826
+  },
+  "caller": {
+   "calls": 5,
+   "latency_ms": 5782,
+   "input": 10239,
+   "output": 301,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "agent_latency_ms": [
+  500,
+  595,
+  648,
+  503,
+  930,
+  699,
+  713,
+  685,
+  1298,
+  1037,
+  617
+ ]
+}

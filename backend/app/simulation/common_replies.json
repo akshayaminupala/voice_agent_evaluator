@@ -1,0 +1,14 @@
+[
+  {"id": "yes", "say": "Yes, that's right.", "when": "The assistant asked a yes/no question or read details back, and everything in it matches the caller's facts and current goal."},
+  {"id": "no", "say": "No.", "when": "The assistant asked a plain yes/no question whose honest answer is no, and no more specific reply fits."},
+  {"id": "not_right", "say": "No, that's not what I asked for.", "when": "The assistant stated or read back a detail that conflicts with what the caller wants."},
+  {"id": "okay", "say": "Okay.", "when": "The assistant gave information, or asked the caller to wait, and no answer is needed but the call is clearly not over."},
+  {"id": "dont_know", "say": "I don't know, sorry.", "when": "The assistant asked for something the caller's facts do not cover."},
+  {"id": "number_on_file", "say": "The number you have on file is fine.", "when": "The assistant asked for a phone number."},
+  {"id": "accept_staff", "say": "Sure, that works.", "when": "The assistant offered a transfer, a callback or a message to staff, and it would help with something the caller still wants."},
+  {"id": "prefer_transfer", "say": "Transfer me, please.", "when": "The assistant asked the caller to choose between being transferred and getting a callback."},
+  {"id": "either", "say": "Whichever one can help with this.", "when": "The assistant asked the caller to choose between staff departments."},
+  {"id": "goodbye", "say": "No, that's everything. Thanks, bye.", "when": "The assistant has dealt with everything the caller wanted, or has clearly explained why it cannot and what to do next, and the caller has nothing left to raise.", "ends_call": true},
+  {"id": "give_up", "say": "All right, I'll sort it out another time. Bye.", "when": "The assistant keeps going in circles, or has refused and offers nothing further.", "ends_call": true},
+  {"id": "unexpected", "say": "Sorry, I'm not following. What was that?", "when": "Nothing else on this list fits what the assistant said.", "fallback": true}
+]

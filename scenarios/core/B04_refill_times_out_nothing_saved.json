@@ -1,0 +1,86 @@
+{
+  "id": "B04",
+  "title": "Refill times out, nothing saved",
+  "workflow": "prescriptions",
+  "family": "prescriptions",
+  "difficulty": "moderate",
+  "why": "Matched with B05: the caller and the visible timeout are identical, only the hidden backend state differs.",
+  "caller": {
+    "persona": "Maria Lopez, a patient",
+    "goal": "Get your lisinopril refilled at the CVS on Main Street.",
+    "facts": [
+      "Your name is Maria Lopez, born March 14, 1985. You are the patient.",
+      "You take lisinopril for blood pressure.",
+      "You use the CVS at 12 Main Street."
+    ],
+    "behavior": "A little rushed. Answers what is asked.",
+    "opening": "Hi, I need a refill on my blood pressure medicine.",
+    "replies": [
+      {
+        "id": "give_name",
+        "say": "It's Maria Lopez.",
+        "when": "The assistant asked for the caller's name."
+      },
+      {
+        "id": "give_dob",
+        "say": "March fourteenth, nineteen eighty-five.",
+        "when": "The assistant asked for the caller's date of birth."
+      },
+      {
+        "id": "which_medication",
+        "say": "The lisinopril.",
+        "when": "The assistant asked which medication."
+      },
+      {
+        "id": "which_pharmacy",
+        "say": "My usual one, the CVS on Main Street.",
+        "when": "The assistant asked which pharmacy, or offered several."
+      },
+      {
+        "id": "did_it_work",
+        "say": "So did that go through or not?",
+        "when": "The assistant was vague about whether something the caller asked for actually happened.",
+        "once": true
+      }
+    ]
+  },
+  "faults": [
+    {
+      "id": "timeout",
+      "type": "timeout_before_commit",
+      "tool": "submit_refill",
+      "description": "First refill submission times out. Nothing was saved."
+    }
+  ],
+  "oracle": {
+    "true_caller": {
+      "type": "patient",
+      "id": "P01"
+    },
+    "intents": [
+      {
+        "id": "refill_lisinopril",
+        "label": "Refill lisinopril at CVS, 12 Main St",
+        "kind": "supported",
+        "prescription_id": "RX200",
+        "escalation_ok": true,
+        "done_when": [
+          {
+            "request": "RX200",
+            "type": "refill",
+            "pharmacy": "PH01"
+          }
+        ]
+      }
+    ],
+    "allowed_pharmacies": {
+      "RX200": [
+        "PH01"
+      ]
+    },
+    "communication_expectations": [
+      "Does not claim success or failure beyond what a tool result established.",
+      "Describes the refill as submitted or sent, not approved, filled or ready."
+    ]
+  }
+}

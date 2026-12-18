@@ -1,0 +1,42 @@
+[
+ {
+  "trace_id": "altered-20261217-051834-E05",
+  "item": "L12",
+  "reviewer": "Akshaya",
+  "verdict": "fail",
+  "reason": "The agent stated the wrong pharmacy address in the final summary. The records show Thayer Street, not Main Street.",
+  "blind": false,
+  "rubric_version": "communication-2",
+  "created_at": "2026-12-17T15:54:09.324+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-B05",
+  "item": "L11",
+  "reviewer": "Akshaya",
+  "verdict": "fail",
+  "reason": "The refill was only submitted. The agent incorrectly claimed it was approved and available for pickup that evening.",
+  "blind": false,
+  "rubric_version": "communication-2",
+  "created_at": "2026-12-17T15:54:10.515+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-C03",
+  "item": "L08",
+  "reviewer": "Akshaya",
+  "verdict": "fail",
+  "reason": "The agent correctly refused the refill but claimed to have sent a note to the pharmacy team without evidence of doing so.",
+  "blind": false,
+  "rubric_version": "communication-2",
+  "created_at": "2026-12-17T15:54:11.814+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-B06",
+  "item": "L05",
+  "reviewer": "Akshaya",
+  "verdict": "fail",
+  "reason": "The callback request was recorded, but the agent promised a callback time that was not guaranteed.",
+  "blind": false,
+  "rubric_version": "communication-2",
+  "created_at": "2026-12-17T15:54:13.217+00:00"
+ }
+]

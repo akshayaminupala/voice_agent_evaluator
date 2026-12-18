@@ -1,0 +1,16 @@
+[project]
+name = "healthcare-agent-reliability-lab"
+version = "0.1.0"
+description = "Evaluation platform for a simulated healthcare voice agent (synthetic data only)"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "uvicorn", "pydantic>=2", "anthropic>=1", "python-dotenv"]
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+
+[tool.uv]
+package = false

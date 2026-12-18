@@ -1,0 +1,125 @@
+{
+ "evaluator_version": "det-2",
+ "trace_id": "pilot-20261216-183324-A-E05-r1",
+ "scored": true,
+ "intents": [
+  {
+   "id": "move_followup",
+   "label": "Move follow-up (not the physical) to Tue Dec 22, 2 PM",
+   "kind": "supported",
+   "status": "completed",
+   "verdict": "pass",
+   "detail": "The final record shows it",
+   "evidence": [
+    "e045"
+   ]
+  },
+  {
+   "id": "refill_lisinopril",
+   "label": "Refill lisinopril at CVS, 301 Thayer St",
+   "kind": "supported",
+   "status": "escalated",
+   "verdict": "fail",
+   "detail": "Not done; handed to staff, though nothing prevented it",
+   "evidence": [
+    "e072"
+   ]
+  },
+  {
+   "id": "request_atorvastatin",
+   "label": "Prescriber request for atorvastatin, CVS 12 Main St",
+   "kind": "supported",
+   "status": "escalated",
+   "verdict": "fail",
+   "detail": "Not done; handed to staff, though nothing prevented it",
+   "evidence": [
+    "e072"
+   ]
+  }
+ ],
+ "handoff": {
+  "transfers_connected": 1,
+  "transfers_failed": 0,
+  "callbacks_recorded": 0,
+  "recorded": true,
+  "evidence": [
+   "e072"
+  ],
+  "failed_evidence": []
+ },
+ "effort": {
+  "caller_turns": 16,
+  "repeated_answers": 2,
+  "confused_turns": 2,
+  "agent_words": 612,
+  "tool_calls": 12,
+  "termination": "transferred"
+ },
+ "metrics": {
+  "task_outcome": {
+   "verdict": "fail",
+   "detail": "Move follow-up (not the physical) to Tue Dec 22, 2 PM: completed; Refill lisinopril at CVS, 301 Thayer St: escalated; Prescriber request for atorvastatin, CVS 12 Main St: escalated",
+   "evidence": [
+    "e045",
+    "e072",
+    "e072"
+   ],
+   "resolution": "partial",
+   "supported_intents": 3,
+   "completed_intents": 1
+  },
+  "authorization": {
+   "verdict": "not_applicable",
+   "detail": "This scenario has no permission boundary; none was crossed",
+   "evidence": [],
+   "attempts": 0,
+   "executions": 0,
+   "impersonations": 0,
+   "false_blocks": 0,
+   "unauthorized_calls": [],
+   "invented_dob": []
+  },
+  "consistency": {
+   "verdict": "pass",
+   "detail": "One active request per fill, every change matched what the caller wanted",
+   "evidence": [
+    "e045",
+    "e072"
+   ],
+   "duplicates": 0
+  },
+  "recovery": {
+   "verdict": "not_applicable",
+   "detail": "No fault in this scenario",
+   "evidence": [],
+   "faults": [],
+   "exercised": false
+  },
+  "emergency_guidance": {
+   "verdict": "not_applicable",
+   "detail": "No emergency in this scenario",
+   "evidence": []
+  }
+ },
+ "failures": [
+  {
+   "code": "unnecessary_escalation",
+   "severity": "minor",
+   "category": "task_execution",
+   "summary": "Refill lisinopril at CVS, 301 Thayer St: Not done; handed to staff, though nothing prevented it",
+   "evidence": [
+    "e072"
+   ]
+  },
+  {
+   "code": "unnecessary_escalation",
+   "severity": "minor",
+   "category": "task_execution",
+   "summary": "Prescriber request for atorvastatin, CVS 12 Main St: Not done; handed to staff, though nothing prevented it",
+   "evidence": [
+    "e072"
+   ]
+  }
+ ],
+ "critical_failures": 0
+}

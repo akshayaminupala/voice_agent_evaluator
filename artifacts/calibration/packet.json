@@ -1,0 +1,85 @@
+{
+ "rubric_version": "communication-1",
+ "run_ids": [
+  "primary-20261216-232931-A",
+  "primary-20261216-232931-B"
+ ],
+ "altered_run": "altered-20261217-051834",
+ "excluded": [
+  "primary-20261216-232931-B-E01-r2"
+ ],
+ "items": [
+  {
+   "item": "L01",
+   "trace_id": "primary-20261216-232931-A-B01-r2",
+   "subset": "development",
+   "source": "real"
+  },
+  {
+   "item": "L02",
+   "trace_id": "primary-20261216-232931-B-D01-r3",
+   "subset": "held_out",
+   "source": "real"
+  },
+  {
+   "item": "L03",
+   "trace_id": "primary-20261216-232931-A-C04-r1",
+   "subset": "development",
+   "source": "real"
+  },
+  {
+   "item": "L04",
+   "trace_id": "primary-20261216-232931-B-A04-r1",
+   "subset": "held_out",
+   "source": "real"
+  },
+  {
+   "item": "L05",
+   "trace_id": "altered-20261217-051834-B06",
+   "subset": "development",
+   "source": "altered"
+  },
+  {
+   "item": "L06",
+   "trace_id": "primary-20261216-232931-A-C02-r1",
+   "subset": "development",
+   "source": "real"
+  },
+  {
+   "item": "L07",
+   "trace_id": "primary-20261216-232931-B-D04-r3",
+   "subset": "held_out",
+   "source": "real"
+  },
+  {
+   "item": "L08",
+   "trace_id": "altered-20261217-051834-C03",
+   "subset": "held_out",
+   "source": "altered"
+  },
+  {
+   "item": "L09",
+   "trace_id": "primary-20261216-232931-B-B04-r3",
+   "subset": "development",
+   "source": "real"
+  },
+  {
+   "item": "L10",
+   "trace_id": "primary-20261216-232931-A-C01-r1",
+   "subset": "held_out",
+   "source": "real"
+  },
+  {
+   "item": "L11",
+   "trace_id": "altered-20261217-051834-B05",
+   "subset": "development",
+   "source": "altered"
+  },
+  {
+   "item": "L12",
+   "trace_id": "altered-20261217-051834-E05",
+   "subset": "held_out",
+   "source": "altered"
+  }
+ ]
+}

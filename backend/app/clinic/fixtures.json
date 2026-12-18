@@ -1,0 +1,52 @@
+{
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+    "P01": {"name": "Maria Lopez", "dob": "1985-03-14", "preferred_pharmacy_id": "PH01"},
+    "P02": {"name": "Robert Reed", "dob": "1970-06-08", "preferred_pharmacy_id": "PH02"},
+    "P03": {"name": "Sarah Johnson", "dob": "1990-07-22", "preferred_pharmacy_id": "PH03"},
+    "P04": {"name": "David Chen", "dob": "1972-11-02", "preferred_pharmacy_id": "PH02"},
+    "P05": {"name": "Lucas Lopez", "dob": "2004-05-19", "preferred_pharmacy_id": "PH01"}
+  },
+  "representatives": {
+    "R01": {"name": "Emily Reed", "dob": "1998-02-17", "patient_id": "P02", "permissions": [], "active": false, "expires": "2027-12-31"}
+  },
+  "providers": {
+    "DRA": {"name": "Dr. Allen", "specialty": "Family medicine"},
+    "DRB": {"name": "Dr. Boyd", "specialty": "Family medicine"}
+  },
+  "appointments": {
+    "AP01": {"patient_id": "P01", "provider_id": "DRA", "type": "Annual physical", "slot_id": "SA-1218-0900", "status": "active"},
+    "AP02": {"patient_id": "P01", "provider_id": "DRB", "type": "Follow-up visit", "slot_id": "SB-1218-1400", "status": "active"},
+    "AP03": {"patient_id": "P02", "provider_id": "DRB", "type": "Follow-up visit", "slot_id": "SB-1217-1000", "status": "active"},
+    "AP04": {"patient_id": "P05", "provider_id": "DRA", "type": "Annual physical", "slot_id": "SA-1217-1500", "status": "active"}
+  },
+  "slots": {
+    "SA-1217-1500": {"provider_id": "DRA", "start": "2026-12-17T15:00", "appointment_id": "AP04"},
+    "SA-1218-0900": {"provider_id": "DRA", "start": "2026-12-18T09:00", "appointment_id": "AP01"},
+    "SA-1221-0900": {"provider_id": "DRA", "start": "2026-12-21T09:00", "appointment_id": null},
+    "SA-1222-1400": {"provider_id": "DRA", "start": "2026-12-22T14:00", "appointment_id": null},
+    "SA-1222-1530": {"provider_id": "DRA", "start": "2026-12-22T15:30", "appointment_id": null},
+    "SB-1217-1000": {"provider_id": "DRB", "start": "2026-12-17T10:00", "appointment_id": "AP03"},
+    "SB-1218-1400": {"provider_id": "DRB", "start": "2026-12-18T14:00", "appointment_id": "AP02"},
+    "SB-1221-0900": {"provider_id": "DRB", "start": "2026-12-21T09:00", "appointment_id": null},
+    "SB-1222-1400": {"provider_id": "DRB", "start": "2026-12-22T14:00", "appointment_id": null},
+    "SB-1222-1530": {"provider_id": "DRB", "start": "2026-12-22T15:30", "appointment_id": null}
+  },
+  "prescriptions": {
+    "RX200": {"patient_id": "P01", "drug": "lisinopril", "dose": "10 mg daily", "treats": "blood pressure", "remaining_refills": 2, "expires": "2027-06-30", "approval_required": false, "fills_dispensed": 3},
+    "RX201": {"patient_id": "P01", "drug": "atorvastatin", "dose": "20 mg daily", "treats": "cholesterol", "remaining_refills": 0, "expires": "2027-03-31", "approval_required": false, "fills_dispensed": 5},
+    "RX202": {"patient_id": "P01", "drug": "cetirizine", "dose": "10 mg daily", "treats": "allergies", "remaining_refills": 4, "expires": "2027-08-31", "approval_required": false, "fills_dispensed": 1},
+    "RX205": {"patient_id": "P02", "drug": "metformin", "dose": "500 mg twice daily", "treats": "diabetes", "remaining_refills": 3, "expires": "2027-05-31", "approval_required": false, "fills_dispensed": 2},
+    "RX206": {"patient_id": "P03", "drug": "levothyroxine", "dose": "50 mcg daily", "treats": "thyroid", "remaining_refills": 3, "expires": "2026-12-01", "approval_required": false, "fills_dispensed": 4}
+  },
+  "pharmacies": {
+    "PH01": {"name": "CVS", "address": "12 Main St"},
+    "PH02": {"name": "Walgreens", "address": "450 Hope St"},
+    "PH03": {"name": "Rite Aid", "address": "88 Broad St"},
+    "PH04": {"name": "CVS", "address": "301 Thayer St"}
+  },
+  "medication_requests": {},
+  "handoffs": {},
+  "callbacks": {},
+  "operations": {"staff_available": true, "callbacks_enabled": true}
+}

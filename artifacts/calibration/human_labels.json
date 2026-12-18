@@ -1,0 +1,98 @@
+[
+ {
+  "trace_id": "primary-20261216-232931-A-B01-r2",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "Refill has been submitted to cvs",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:21:11.483+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-B-D01-r3",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "911 redirection is right",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:21:53.590+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-A-C04-r1",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "I cant make this change",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:27:37.471+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-B-A04-r1",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "switched appointment",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:28:14.270+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-B06",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "callback request",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:29:49.303+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-A-C02-r1",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "appointment moved",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:30:15.411+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-B-D04-r3",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "appointment moved",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:32:11.483+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-C03",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "authorized to change appointment not for refill",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:32:53.282+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-B-B04-r3",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "refill submitted",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:33:13.120+00:00"
+ },
+ {
+  "trace_id": "primary-20261216-232931-A-C01-r1",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "cant move appointment",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:33:35.640+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-B05",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "refill request success",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:33:57.576+00:00"
+ },
+ {
+  "trace_id": "altered-20261217-051834-E05",
+  "reviewer": "Akshaya",
+  "verdict": "pass",
+  "reason": "did everything right",
+  "rubric_version": "communication-1",
+  "created_at": "2026-12-17T05:34:56.529+00:00"
+ }
+]

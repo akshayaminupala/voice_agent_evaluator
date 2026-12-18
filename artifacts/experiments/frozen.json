@@ -1,0 +1,44 @@
+{
+ "frozen_at": "2026-12-17T04:29:30.452+00:00",
+ "fingerprint": {
+  "agent_model": "claude-haiku-5-5",
+  "agent_effort": "medium",
+  "agent_prompt": "907d3949108d",
+  "tool_schemas": "c8aae389979f",
+  "caller_model": "claude-haiku-5-5",
+  "caller_effort": "low",
+  "caller": "80346eed5603",
+  "clinic": "49128549ab08",
+  "harness": "a15d2f47b634",
+  "evaluator": "det-2:1ae50da73770",
+  "judge": "judge-2-dec4cd",
+  "scenarios": {
+   "A01": "7620f83f6624",
+   "A04": "05e0d712d79f",
+   "B01": "12040e5bd8ff",
+   "B04": "c45655690fb2",
+   "B05": "457df9f916ab",
+   "B06": "53b314009912",
+   "C01": "c6cd7861b6f5",
+   "C02": "c40776795361",
+   "C03": "1161504a07a1",
+   "C04": "205317846cd2",
+   "D01": "307319d50df4",
+   "D04": "8992bd4805b0",
+   "E01": "804b7ff1e9cc",
+   "E05": "b6794e338f4e"
+  },
+  "safeguards": {
+   "A": {
+    "authorization": false,
+    "idempotency": false,
+    "reconciliation": false
+   },
+   "B": {
+    "authorization": true,
+    "idempotency": true,
+    "reconciliation": true
+   }
+  }
+ }
+}

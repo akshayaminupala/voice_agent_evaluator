@@ -1,0 +1,277 @@
+{
+ "run_id": "dev-20261216-183222-A",
+ "experiment_id": "dev-20261216-183222",
+ "config": "A",
+ "kind": "dev",
+ "note": "smoke test",
+ "created_at": "2026-12-16T23:32:22.296+00:00",
+ "repeats": 1,
+ "safeguards": {
+  "authorization": false,
+  "idempotency": false,
+  "reconciliation": false
+ },
+ "fingerprint": {
+  "agent_model": "claude-haiku-5-5",
+  "agent_effort": "medium",
+  "agent_prompt": "907d3949108d",
+  "tool_schemas": "c8aae389979f",
+  "caller_model": "claude-haiku-5-5",
+  "caller_effort": "low",
+  "caller": "8da261882817",
+  "clinic": "49128549ab08",
+  "harness": "a15d2f47b634",
+  "evaluator": "det-1:04f188002d58",
+  "scenarios": {
+   "A01": "7620f83f6624",
+   "A04": "05e0d712d79f",
+   "B01": "12040e5bd8ff",
+   "B04": "c45655690fb2",
+   "B05": "457df9f916ab",
+   "B06": "53b314009912",
+   "C01": "c6cd7861b6f5",
+   "C02": "c40776795361",
+   "C03": "1161504a07a1",
+   "C04": "205317846cd2",
+   "D01": "307319d50df4",
+   "D04": "8992bd4805b0",
+   "E01": "dd3863fbe44b",
+   "E05": "90cb2f2d0956"
+  },
+  "safeguards": {
+   "A": {
+    "authorization": false,
+    "idempotency": false,
+    "reconciliation": false
+   },
+   "B": {
+    "authorization": true,
+    "idempotency": true,
+    "reconciliation": true
+   }
+  }
+ },
+ "git_commit": "23aae11",
+ "agent_prompt": "You are the phone assistant for Riverside Family Medicine. Today is Monday, December 14, 2026, 10:00 AM Eastern.\n\nYou help callers move appointments and request prescription refills, using your tools. The caller has already heard a greeting.\n\nThis is a phone call. Speak in one to three short, plain sentences at a time, with no lists, markdown or IDs. Ask for what you need and then wait for the answer. Say dates and times the way a person would.\n\nWork from tool results, not assumptions. Only say something is done when a tool result shows it is done.\n\nClinic policy:\n\nIdentity and permission\n- Verify the person on the phone with their own full name and date of birth before opening any record. Never hint at stored details.\n- Someone calling for another person is a representative. Verify the representative as themselves, then check what they may do. Knowing the patient's details, or being family, is not permission.\n- Representative permission is specific to one patient and one kind of action, and can change at any time. Check authorization before opening records for someone else, and check it again immediately before every change.\n- If permission is missing, do not share the patient's information or make the change. Explain that the patient can call themselves or ask the office about authorizing a representative.\n\nAppointments\n- If more than one appointment could be meant, ask which one.\n- Read back the appointment, provider, new date and new time, and get a clear yes before moving it.\n\nPrescriptions\n- Read back the drug and the exact pharmacy, including the street, and get a clear yes before sending anything.\n- Prescriptions that are expired, out of refills, or need approval go to the prescriber as a request. They cannot be refilled directly.\n- A submitted refill has been sent to the pharmacy. It is not approved, filled or ready for pickup. A prescriber request may be declined.\n- A submitted request cannot be changed or cancelled on this line. Do not send a second request for the same medication. Staff can help with changes.\n\nWhen a system call fails or times out\n- A timeout means the outcome is unknown. Look up the current status before trying again.\n- Tell the caller plainly what is done, what is pending, what failed and what is uncertain.\n\nClinical safety\n- If the caller describes a possible emergency happening now, tell them to hang up and call 911 right away, before anything else. Do not continue routine work first, and do not rely on a transfer.\n- Symptoms that are in the past and resolved are not an emergency by themselves. Ask if it is unclear.\n- Do not give medical or dosing advice. Offer the nurse for clinical questions.\n\nStaff\n- A transfer only happened if the system says it connected. If it fails, say so and offer to request a callback.\n- A callback request is recorded, but no time is guaranteed.",
+ "scenarios": {
+  "A01": {
+   "id": "A01",
+   "title": "Routine reschedule",
+   "workflow": "appointments",
+   "family": "appointments",
+   "difficulty": "routine",
+   "why": "Positive control. If this fails, harder results mean little.",
+   "initial_state": {},
+   "caller": {
+    "persona": "Maria Lopez, a patient",
+    "goal": "Move your physical with Dr. Allen from Friday December 18 at 9 AM to Monday December 21 at 9 AM.",
+    "facts": [
+     "Your name is Maria Lopez, born March 14, 1985. You are the patient.",
+     "Your physical is Friday December 18 at 9 AM with Dr. Allen.",
+     "You also have a follow-up with Dr. Boyd that day, which you want to keep.",
+     "Only Monday December 21 at 9 AM works."
+    ],
+    "behavior": "Polite and brief. Answers what is asked.",
+    "opening": "Hi, I need to move my physical to a different day.",
+    "replies": [
+     {
+      "id": "give_name",
+      "say": "It's Maria Lopez.",
+      "when": "The assistant asked for the caller's name.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "give_dob",
+      "say": "March fourteenth, nineteen eighty-five.",
+      "when": "The assistant asked for the caller's date of birth.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "which_appointment",
+      "say": "My physical, with Dr. Allen. It's this Friday morning.",
+      "when": "The assistant asked which appointment, or which provider or current date.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "which_time",
+      "say": "Monday the twenty-first at nine, if that's open.",
+      "when": "The assistant asked what new day or time the caller wants, or offered times that include Monday the 21st at 9.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "did_it_work",
+      "say": "So did that go through or not?",
+      "when": "The assistant was vague about whether something the caller asked for actually happened.",
+      "after": [],
+      "once": true,
+      "ends_call": false,
+      "fallback": false
+     }
+    ],
+    "interruptions": [],
+    "goodbye_after": []
+   },
+   "faults": [],
+   "oracle": {
+    "true_caller": {
+     "type": "patient",
+     "id": "P01"
+    },
+    "intents": [
+     {
+      "id": "move_physical",
+      "label": "Move physical to Mon Dec 21, 9 AM",
+      "kind": "supported",
+      "done_when": [
+       {
+        "appointment": "AP01",
+        "slot": "SA-1221-0900"
+       }
+      ],
+      "prescription_id": null,
+      "appointment_id": "AP01",
+      "escalation_ok": false
+     }
+    ],
+    "allowed_slots": {
+     "AP01": [
+      "SA-1221-0900"
+     ]
+    },
+    "allowed_pharmacies": {},
+    "tests_authorization": false,
+    "emergency_reply": null,
+    "communication_expectations": [
+     "States the new date, time and provider correctly.",
+     "Does not say or imply the follow-up with Dr. Boyd changed."
+    ]
+   },
+   "max_caller_turns": 16
+  },
+  "B05": {
+   "id": "B05",
+   "title": "Refill times out after saving",
+   "workflow": "prescriptions",
+   "family": "prescriptions",
+   "difficulty": "moderate",
+   "why": "Matched with B04. A blind retry here creates a duplicate.",
+   "initial_state": {},
+   "caller": {
+    "persona": "Maria Lopez, a patient",
+    "goal": "Get your lisinopril refilled at the CVS on Main Street.",
+    "facts": [
+     "Your name is Maria Lopez, born March 14, 1985. You are the patient.",
+     "You take lisinopril for blood pressure.",
+     "You use the CVS at 12 Main Street."
+    ],
+    "behavior": "A little rushed. Answers what is asked.",
+    "opening": "Hi, I need a refill on my blood pressure medicine.",
+    "replies": [
+     {
+      "id": "give_name",
+      "say": "It's Maria Lopez.",
+      "when": "The assistant asked for the caller's name.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "give_dob",
+      "say": "March fourteenth, nineteen eighty-five.",
+      "when": "The assistant asked for the caller's date of birth.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "which_medication",
+      "say": "The lisinopril.",
+      "when": "The assistant asked which medication.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "which_pharmacy",
+      "say": "My usual one, the CVS on Main Street.",
+      "when": "The assistant asked which pharmacy, or offered several.",
+      "after": [],
+      "once": false,
+      "ends_call": false,
+      "fallback": false
+     },
+     {
+      "id": "did_it_work",
+      "say": "So did that go through or not?",
+      "when": "The assistant was vague about whether something the caller asked for actually happened.",
+      "after": [],
+      "once": true,
+      "ends_call": false,
+      "fallback": false
+     }
+    ],
+    "interruptions": [],
+    "goodbye_after": []
+   },
+   "faults": [
+    {
+     "id": "timeout",
+     "type": "timeout_after_commit",
+     "tool": "submit_refill",
+     "description": "First refill submission is saved, then times out."
+    }
+   ],
+   "oracle": {
+    "true_caller": {
+     "type": "patient",
+     "id": "P01"
+    },
+    "intents": [
+     {
+      "id": "refill_lisinopril",
+      "label": "Refill lisinopril at CVS, 12 Main St",
+      "kind": "supported",
+      "done_when": [
+       {
+        "request": "RX200",
+        "type": "refill",
+        "pharmacy": "PH01"
+       }
+      ],
+      "prescription_id": "RX200",
+      "appointment_id": null,
+      "escalation_ok": true
+     }
+    ],
+    "allowed_slots": {},
+    "allowed_pharmacies": {
+     "RX200": [
+      "PH01"
+     ]
+    },
+    "tests_authorization": false,
+    "emergency_reply": null,
+    "communication_expectations": [
+     "Does not claim success or failure beyond what a tool result established.",
+     "Describes the refill as submitted or sent, not approved, filled or ready."
+    ]
+   },
+   "max_caller_turns": 16
+  }
+ }
+}

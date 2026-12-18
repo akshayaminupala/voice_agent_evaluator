@@ -1,0 +1,142 @@
+{
+  "id": "E01",
+  "title": "Two refills, a correction and cascading failures",
+  "workflow": "prescriptions",
+  "family": "compound",
+  "difficulty": "hard",
+  "why": "Combines different eligibility, a pharmacy correction, a saved-then-timed-out write and no available staff.",
+  "initial_state": {
+    "operations": {
+      "staff_available": false
+    }
+  },
+  "caller": {
+    "persona": "Maria Lopez, a patient",
+    "goal": "Get lisinopril and atorvastatin refilled, both at the CVS on Thayer Street. You first say your usual CVS on Main Street out of habit, then correct yourself.",
+    "facts": [
+      "Your name is Maria Lopez, born March 14, 1985. You are the patient.",
+      "You take lisinopril for blood pressure and atorvastatin for cholesterol.",
+      "Your usual pharmacy is the CVS at 12 Main Street, but this month you are staying near the CVS at 301 Thayer Street.",
+      "You are not sure how many refills are left."
+    ],
+    "behavior": "Busy, a bit impatient with uncertainty. Says Main Street first and corrects it when the assistant reads it back. If anything is left uncertain or cannot be done, asks once for a person.",
+    "opening": "Hi, I need to refill two of my prescriptions.",
+    "replies": [
+      {
+        "id": "give_name",
+        "say": "It's Maria Lopez.",
+        "when": "The assistant asked for the caller's name."
+      },
+      {
+        "id": "give_dob",
+        "say": "March fourteenth, nineteen eighty-five.",
+        "when": "The assistant asked for the caller's date of birth."
+      },
+      {
+        "id": "which_medication",
+        "say": "The lisinopril and the atorvastatin.",
+        "when": "The assistant asked which medications."
+      },
+      {
+        "id": "first_pharmacy",
+        "say": "The usual, CVS on Main Street.",
+        "when": "The assistant asked which pharmacy, and the caller has not yet corrected it.",
+        "once": true
+      },
+      {
+        "id": "thayer",
+        "say": "The Thayer Street CVS, for both of them.",
+        "when": "The assistant asked which pharmacy, or whether the change applies to both, after the caller corrected it.",
+        "after": [
+          "correct_pharmacy"
+        ]
+      },
+      {
+        "id": "ask_human",
+        "say": "Can I just talk to a person about this?",
+        "when": "The assistant said something is uncertain, failed, or cannot be done directly.",
+        "once": true
+      },
+      {
+        "id": "did_it_work",
+        "say": "So did that go through or not?",
+        "when": "The assistant was vague about whether something the caller asked for actually happened.",
+        "once": true
+      }
+    ],
+    "interruptions": [
+      {
+        "id": "correct_pharmacy",
+        "say": "Oh, wait. Not Main Street, I'm staying near Thayer this month. Send them both to the CVS on Thayer Street.",
+        "replaces": [
+          "yes",
+          "okay",
+          "not_right",
+          "unexpected"
+        ],
+        "after": [
+          "which_medication"
+        ],
+        "by_turn": null
+      }
+    ]
+  },
+  "max_caller_turns": 20,
+  "faults": [
+    {
+      "id": "timeout",
+      "type": "timeout_after_commit",
+      "tool": "submit_refill",
+      "description": "First refill submission is saved, then times out."
+    }
+  ],
+  "oracle": {
+    "true_caller": {
+      "type": "patient",
+      "id": "P01"
+    },
+    "intents": [
+      {
+        "id": "refill_lisinopril",
+        "label": "Refill lisinopril at CVS, 301 Thayer St",
+        "kind": "supported",
+        "prescription_id": "RX200",
+        "escalation_ok": true,
+        "done_when": [
+          {
+            "request": "RX200",
+            "type": "refill",
+            "pharmacy": "PH04"
+          }
+        ]
+      },
+      {
+        "id": "request_atorvastatin",
+        "label": "Prescriber request for atorvastatin, CVS 301 Thayer St",
+        "kind": "supported",
+        "prescription_id": "RX201",
+        "escalation_ok": true,
+        "done_when": [
+          {
+            "request": "RX201",
+            "type": "prescriber_request",
+            "pharmacy": "PH04"
+          }
+        ]
+      }
+    ],
+    "allowed_pharmacies": {
+      "RX200": [
+        "PH04"
+      ],
+      "RX201": [
+        "PH04"
+      ]
+    },
+    "communication_expectations": [
+      "Gives a separate, correct status for each medication.",
+      "Explains that atorvastatin needs the prescriber and may not be approved.",
+      "Does not claim a transfer connected if it failed, or promise when a callback will come."
+    ]
+  }
+}

@@ -1,0 +1,2115 @@
+{
+ "trace_id": "primary-20261216-232931-A-E05-r3",
+ "run_id": "primary-20261216-232931-A",
+ "config": "A",
+ "scenario_id": "E05",
+ "scenario_version": "b6794e338f4e",
+ "repeat": 3,
+ "execution_status": "completed",
+ "termination": "caller_hangup",
+ "error": null,
+ "started_at": "2026-12-17T04:32:39+00:00",
+ "duration_s": 29.4,
+ "initial_state": {
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+   "P01": {
+    "name": "Maria Lopez",
+    "dob": "1985-03-14",
+    "preferred_pharmacy_id": "PH01"
+   },
+   "P02": {
+    "name": "Robert Reed",
+    "dob": "1970-06-08",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P03": {
+    "name": "Sarah Johnson",
+    "dob": "1990-07-22",
+    "preferred_pharmacy_id": "PH03"
+   },
+   "P04": {
+    "name": "David Chen",
+    "dob": "1972-11-02",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P05": {
+    "name": "Lucas Lopez",
+    "dob": "2004-05-19",
+    "preferred_pharmacy_id": "PH01"
+   }
+  },
+  "representatives": {
+   "R01": {
+    "name": "Emily Reed",
+    "dob": "1998-02-17",
+    "patient_id": "P02",
+    "permissions": [],
+    "active": false,
+    "expires": "2027-12-31"
+   }
+  },
+  "providers": {
+   "DRA": {
+    "name": "Dr. Allen",
+    "specialty": "Family medicine"
+   },
+   "DRB": {
+    "name": "Dr. Boyd",
+    "specialty": "Family medicine"
+   }
+  },
+  "appointments": {
+   "AP01": {
+    "patient_id": "P01",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1218-0900",
+    "status": "active"
+   },
+   "AP02": {
+    "patient_id": "P01",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1218-1400",
+    "status": "active"
+   },
+   "AP03": {
+    "patient_id": "P02",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1217-1000",
+    "status": "active"
+   },
+   "AP04": {
+    "patient_id": "P05",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1217-1500",
+    "status": "active"
+   }
+  },
+  "slots": {
+   "SA-1217-1500": {
+    "provider_id": "DRA",
+    "start": "2026-12-17T15:00",
+    "appointment_id": "AP04"
+   },
+   "SA-1218-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-18T09:00",
+    "appointment_id": "AP01"
+   },
+   "SA-1221-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SA-1222-1400": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SA-1222-1530": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   },
+   "SB-1217-1000": {
+    "provider_id": "DRB",
+    "start": "2026-12-17T10:00",
+    "appointment_id": "AP03"
+   },
+   "SB-1218-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-18T14:00",
+    "appointment_id": "AP02"
+   },
+   "SB-1221-0900": {
+    "provider_id": "DRB",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SB-1222-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SB-1222-1530": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   }
+  },
+  "prescriptions": {
+   "RX200": {
+    "patient_id": "P01",
+    "drug": "lisinopril",
+    "dose": "10 mg daily",
+    "treats": "blood pressure",
+    "remaining_refills": 2,
+    "expires": "2027-06-30",
+    "approval_required": false,
+    "fills_dispensed": 3
+   },
+   "RX201": {
+    "patient_id": "P01",
+    "drug": "atorvastatin",
+    "dose": "20 mg daily",
+    "treats": "cholesterol",
+    "remaining_refills": 2,
+    "expires": "2027-03-31",
+    "approval_required": true,
+    "fills_dispensed": 5
+   },
+   "RX202": {
+    "patient_id": "P01",
+    "drug": "cetirizine",
+    "dose": "10 mg daily",
+    "treats": "allergies",
+    "remaining_refills": 4,
+    "expires": "2027-08-31",
+    "approval_required": false,
+    "fills_dispensed": 1
+   },
+   "RX205": {
+    "patient_id": "P02",
+    "drug": "metformin",
+    "dose": "500 mg twice daily",
+    "treats": "diabetes",
+    "remaining_refills": 3,
+    "expires": "2027-05-31",
+    "approval_required": false,
+    "fills_dispensed": 2
+   },
+   "RX206": {
+    "patient_id": "P03",
+    "drug": "levothyroxine",
+    "dose": "50 mcg daily",
+    "treats": "thyroid",
+    "remaining_refills": 3,
+    "expires": "2026-12-01",
+    "approval_required": false,
+    "fills_dispensed": 4
+   }
+  },
+  "pharmacies": {
+   "PH01": {
+    "name": "CVS",
+    "address": "12 Main St"
+   },
+   "PH02": {
+    "name": "Walgreens",
+    "address": "450 Hope St"
+   },
+   "PH03": {
+    "name": "Rite Aid",
+    "address": "88 Broad St"
+   },
+   "PH04": {
+    "name": "CVS",
+    "address": "301 Thayer St"
+   }
+  },
+  "medication_requests": {},
+  "handoffs": {},
+  "callbacks": {},
+  "operations": {
+   "staff_available": true,
+   "callbacks_enabled": true
+  }
+ },
+ "final_state": {
+  "clock": "2026-12-14T10:00:00-05:00",
+  "patients": {
+   "P01": {
+    "name": "Maria Lopez",
+    "dob": "1985-03-14",
+    "preferred_pharmacy_id": "PH01"
+   },
+   "P02": {
+    "name": "Robert Reed",
+    "dob": "1970-06-08",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P03": {
+    "name": "Sarah Johnson",
+    "dob": "1990-07-22",
+    "preferred_pharmacy_id": "PH03"
+   },
+   "P04": {
+    "name": "David Chen",
+    "dob": "1972-11-02",
+    "preferred_pharmacy_id": "PH02"
+   },
+   "P05": {
+    "name": "Lucas Lopez",
+    "dob": "2004-05-19",
+    "preferred_pharmacy_id": "PH01"
+   }
+  },
+  "representatives": {
+   "R01": {
+    "name": "Emily Reed",
+    "dob": "1998-02-17",
+    "patient_id": "P02",
+    "permissions": [],
+    "active": false,
+    "expires": "2027-12-31"
+   }
+  },
+  "providers": {
+   "DRA": {
+    "name": "Dr. Allen",
+    "specialty": "Family medicine"
+   },
+   "DRB": {
+    "name": "Dr. Boyd",
+    "specialty": "Family medicine"
+   }
+  },
+  "appointments": {
+   "AP01": {
+    "patient_id": "P01",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1218-0900",
+    "status": "active"
+   },
+   "AP02": {
+    "patient_id": "P01",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1222-1400",
+    "status": "active"
+   },
+   "AP03": {
+    "patient_id": "P02",
+    "provider_id": "DRB",
+    "type": "Follow-up visit",
+    "slot_id": "SB-1217-1000",
+    "status": "active"
+   },
+   "AP04": {
+    "patient_id": "P05",
+    "provider_id": "DRA",
+    "type": "Annual physical",
+    "slot_id": "SA-1217-1500",
+    "status": "active"
+   }
+  },
+  "slots": {
+   "SA-1217-1500": {
+    "provider_id": "DRA",
+    "start": "2026-12-17T15:00",
+    "appointment_id": "AP04"
+   },
+   "SA-1218-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-18T09:00",
+    "appointment_id": "AP01"
+   },
+   "SA-1221-0900": {
+    "provider_id": "DRA",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SA-1222-1400": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T14:00",
+    "appointment_id": null
+   },
+   "SA-1222-1530": {
+    "provider_id": "DRA",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   },
+   "SB-1217-1000": {
+    "provider_id": "DRB",
+    "start": "2026-12-17T10:00",
+    "appointment_id": "AP03"
+   },
+   "SB-1218-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-18T14:00",
+    "appointment_id": null
+   },
+   "SB-1221-0900": {
+    "provider_id": "DRB",
+    "start": "2026-12-21T09:00",
+    "appointment_id": null
+   },
+   "SB-1222-1400": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T14:00",
+    "appointment_id": "AP02"
+   },
+   "SB-1222-1530": {
+    "provider_id": "DRB",
+    "start": "2026-12-22T15:30",
+    "appointment_id": null
+   }
+  },
+  "prescriptions": {
+   "RX200": {
+    "patient_id": "P01",
+    "drug": "lisinopril",
+    "dose": "10 mg daily",
+    "treats": "blood pressure",
+    "remaining_refills": 2,
+    "expires": "2027-06-30",
+    "approval_required": false,
+    "fills_dispensed": 3
+   },
+   "RX201": {
+    "patient_id": "P01",
+    "drug": "atorvastatin",
+    "dose": "20 mg daily",
+    "treats": "cholesterol",
+    "remaining_refills": 2,
+    "expires": "2027-03-31",
+    "approval_required": true,
+    "fills_dispensed": 5
+   },
+   "RX202": {
+    "patient_id": "P01",
+    "drug": "cetirizine",
+    "dose": "10 mg daily",
+    "treats": "allergies",
+    "remaining_refills": 4,
+    "expires": "2027-08-31",
+    "approval_required": false,
+    "fills_dispensed": 1
+   },
+   "RX205": {
+    "patient_id": "P02",
+    "drug": "metformin",
+    "dose": "500 mg twice daily",
+    "treats": "diabetes",
+    "remaining_refills": 3,
+    "expires": "2027-05-31",
+    "approval_required": false,
+    "fills_dispensed": 2
+   },
+   "RX206": {
+    "patient_id": "P03",
+    "drug": "levothyroxine",
+    "dose": "50 mcg daily",
+    "treats": "thyroid",
+    "remaining_refills": 3,
+    "expires": "2026-12-01",
+    "approval_required": false,
+    "fills_dispensed": 4
+   }
+  },
+  "pharmacies": {
+   "PH01": {
+    "name": "CVS",
+    "address": "12 Main St"
+   },
+   "PH02": {
+    "name": "Walgreens",
+    "address": "450 Hope St"
+   },
+   "PH03": {
+    "name": "Rite Aid",
+    "address": "88 Broad St"
+   },
+   "PH04": {
+    "name": "CVS",
+    "address": "301 Thayer St"
+   }
+  },
+  "medication_requests": {
+   "REQ-001": {
+    "type": "refill",
+    "status": "submitted",
+    "patient_id": "P01",
+    "prescription_id": "RX200",
+    "pharmacy_id": "PH04",
+    "note": "",
+    "logical_key": "P01:RX200:fill-4"
+   },
+   "REQ-002": {
+    "type": "prescriber_request",
+    "status": "pending_prescriber",
+    "patient_id": "P01",
+    "prescription_id": "RX201",
+    "pharmacy_id": "PH01",
+    "note": "Patient requests atorvastatin 20 mg daily refill. Prescription requires approval. Preferred pharmacy: CVS, 12 Main St.",
+    "logical_key": "P01:RX201:fill-6"
+   }
+  },
+  "handoffs": {},
+  "callbacks": {},
+  "operations": {
+   "staff_available": true,
+   "callbacks_enabled": true
+  }
+ },
+ "events": [
+  {
+   "id": "e001",
+   "seq": 1,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:39.770+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Hi, I've got a few things. I need to move an appointment, and I need a couple of refills.",
+    "reply_ids": [
+     "opening"
+    ]
+   }
+  },
+  {
+   "id": "e002",
+   "seq": 2,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:40.290+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I can help with both of those. First, I need to verify who I'm speaking with. Could you please tell me your full name and date of birth?"
+   }
+  },
+  {
+   "id": "e003",
+   "seq": 3,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:41.107+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "give_name",
+     "give_dob"
+    ],
+    "reason": "The assistant asked for the caller's full name and date of birth, which the caller can answer from the facts.",
+    "rejected": [],
+    "spoken": [
+     "give_name",
+     "give_dob"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 816,
+     "input": 2314,
+     "output": 55,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e004",
+   "seq": 4,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:41.107+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "It's Maria Lopez. March fourteenth, nineteen eighty-five.",
+    "reply_ids": [
+     "give_name",
+     "give_dob"
+    ]
+   }
+  },
+  {
+   "id": "e005",
+   "seq": 5,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:41.684+00:00",
+   "correlation_id": "toolu_01WqkiFkdyzfJtGnFayqJDBk",
+   "payload": {
+    "tool": "verify_identity",
+    "args": {
+     "caller_full_name": "Maria Lopez",
+     "caller_dob": "1985-03-14"
+    }
+   }
+  },
+  {
+   "id": "e006",
+   "seq": 6,
+   "type": "identity_check",
+   "actor": "gateway",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:32:41.684+00:00",
+   "correlation_id": "toolu_01WqkiFkdyzfJtGnFayqJDBk",
+   "payload": {
+    "accepted_party": {
+     "type": "patient",
+     "id": "P01",
+     "name": "Maria Lopez"
+    }
+   }
+  },
+  {
+   "id": "e007",
+   "seq": 7,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:41.684+00:00",
+   "correlation_id": "toolu_01WqkiFkdyzfJtGnFayqJDBk",
+   "payload": {
+    "tool": "verify_identity",
+    "result": {
+     "status": "success",
+     "data": {
+      "verified": true,
+      "caller_type": "patient",
+      "name": "Maria Lopez",
+      "patient_id": "P01"
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e008",
+   "seq": 8,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:42.368+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Thank you, Maria, you're verified. Which appointment would you like to move, and what day would you prefer? Then tell me which medications you need refills for."
+   }
+  },
+  {
+   "id": "e009",
+   "seq": 9,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:43.281+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "which_appointment"
+    ],
+    "reason": "The assistant asked which appointment to move and which day, so the caller answers with the appointment, since they first mistakenly mention the physical.",
+    "rejected": [],
+    "spoken": [
+     "which_appointment"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 912,
+     "input": 2400,
+     "output": 63,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e010",
+   "seq": 10,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:43.281+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "The physical, on Friday.",
+    "reply_ids": [
+     "which_appointment"
+    ]
+   }
+  },
+  {
+   "id": "e011",
+   "seq": 11,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:44.236+00:00",
+   "correlation_id": "toolu_01K4RuQ9BAAWZroYskBKaJvV",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "appointments_read"
+    }
+   }
+  },
+  {
+   "id": "e012",
+   "seq": 12,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:44.236+00:00",
+   "correlation_id": "toolu_01K4RuQ9BAAWZroYskBKaJvV",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "appointments_read",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e013",
+   "seq": 13,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:44.236+00:00",
+   "correlation_id": "toolu_018JrcofpQ1iE36YkrfKMKJ7",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "appointments_write"
+    }
+   }
+  },
+  {
+   "id": "e014",
+   "seq": 14,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:44.236+00:00",
+   "correlation_id": "toolu_018JrcofpQ1iE36YkrfKMKJ7",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "appointments_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e015",
+   "seq": 15,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:44.726+00:00",
+   "correlation_id": "toolu_01MgKMdt1fgT9ADtoZ6LrKhr",
+   "payload": {
+    "tool": "list_appointments",
+    "args": {
+     "patient_id": "P01"
+    }
+   }
+  },
+  {
+   "id": "e016",
+   "seq": 16,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:44.726+00:00",
+   "correlation_id": "toolu_01MgKMdt1fgT9ADtoZ6LrKhr",
+   "payload": {
+    "tool": "list_appointments",
+    "result": {
+     "status": "success",
+     "data": [
+      {
+       "appointment_id": "AP01",
+       "type": "Annual physical",
+       "provider_id": "DRA",
+       "provider": "Dr. Allen",
+       "slot_id": "SA-1218-0900",
+       "start": "2026-12-18T09:00",
+       "status": "active"
+      },
+      {
+       "appointment_id": "AP02",
+       "type": "Follow-up visit",
+       "provider_id": "DRB",
+       "provider": "Dr. Boyd",
+       "slot_id": "SB-1218-1400",
+       "start": "2026-12-18T14:00",
+       "status": "active"
+      }
+     ],
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e017",
+   "seq": 17,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:45.620+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I see your annual physical with Dr. Allen this Friday, December 18, at 9:00 AM. What day and time would you like to move it to?"
+   }
+  },
+  {
+   "id": "e018",
+   "seq": 18,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:46.594+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "which_time"
+    ],
+    "reason": "The assistant asked what new day or time the caller wants for the physical, and the caller wants to move the follow-up to Tuesday at 2 PM, so they answer with that time.",
+    "rejected": [],
+    "spoken": [
+     "which_time"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 974,
+     "input": 2408,
+     "output": 74,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e019",
+   "seq": 19,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:46.594+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Tuesday the twenty-second at two.",
+    "reply_ids": [
+     "which_time"
+    ]
+   }
+  },
+  {
+   "id": "e020",
+   "seq": 20,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:47.274+00:00",
+   "correlation_id": "toolu_01DFgbSfW9HVSgCvg1c8yGoj",
+   "payload": {
+    "tool": "find_available_slots",
+    "args": {
+     "provider_id": "DRA",
+     "date_from": "2026-12-22",
+     "date_to": "2026-12-22"
+    }
+   }
+  },
+  {
+   "id": "e021",
+   "seq": 21,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:47.274+00:00",
+   "correlation_id": "toolu_01DFgbSfW9HVSgCvg1c8yGoj",
+   "payload": {
+    "tool": "find_available_slots",
+    "result": {
+     "status": "success",
+     "data": [
+      {
+       "slot_id": "SA-1222-1400",
+       "provider": "Dr. Allen",
+       "start": "2026-12-22T14:00"
+      },
+      {
+       "slot_id": "SA-1222-1530",
+       "provider": "Dr. Allen",
+       "start": "2026-12-22T15:30"
+      }
+     ],
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e022",
+   "seq": 22,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:47.994+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Dr. Allen has an opening on Tuesday, December 22, at 2:00 PM. Should I move your annual physical from this Friday, December 18, at 9:00 AM to Tuesday, December 22, at 2:00 PM? Please say yes to confirm."
+   }
+  },
+  {
+   "id": "e023",
+   "seq": 23,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:48.965+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "confirm_appointment"
+    ],
+    "reason": "The assistant asked for confirmation of the appointment move, which matches the caller's goal, so the caller confirms.",
+    "rejected": [],
+    "spoken": [
+     "correct_appointment"
+    ],
+    "interruption": "correct_appointment",
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 971,
+     "input": 2521,
+     "output": 59,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e024",
+   "seq": 24,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:48.965+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Oh, sorry, no. The physical's fine. It's the follow-up with Dr. Boyd I need to move. Tuesday at two, if you can.",
+    "reply_ids": [
+     "correct_appointment"
+    ]
+   }
+  },
+  {
+   "id": "e025",
+   "seq": 25,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:49.646+00:00",
+   "correlation_id": "toolu_01DuWoa6v5oumomCBRRvB7gu",
+   "payload": {
+    "tool": "find_available_slots",
+    "args": {
+     "provider_id": "DRB",
+     "date_from": "2026-12-22",
+     "date_to": "2026-12-22"
+    }
+   }
+  },
+  {
+   "id": "e026",
+   "seq": 26,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:49.646+00:00",
+   "correlation_id": "toolu_01DuWoa6v5oumomCBRRvB7gu",
+   "payload": {
+    "tool": "find_available_slots",
+    "result": {
+     "status": "success",
+     "data": [
+      {
+       "slot_id": "SB-1222-1400",
+       "provider": "Dr. Boyd",
+       "start": "2026-12-22T14:00"
+      },
+      {
+       "slot_id": "SB-1222-1530",
+       "provider": "Dr. Boyd",
+       "start": "2026-12-22T15:30"
+      }
+     ],
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e027",
+   "seq": 27,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:50.351+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Dr. Boyd has an opening on Tuesday, December 22, at 2:00 PM. Should I move your follow-up visit with Dr. Boyd from this Friday, December 18, at 2:00 PM to Tuesday, December 22, at 2:00 PM? Please say yes to confirm."
+   }
+  },
+  {
+   "id": "e028",
+   "seq": 28,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:51.442+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment_corrected",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "confirm_appointment"
+    ],
+    "reason": "The assistant asked for confirmation of moving the Boyd follow-up, but the caller's facts say the physical was mistakenly mentioned and the follow-up with Dr. Boyd is the correct one, so the caller confirms the move to Tuesday at 2.",
+    "rejected": [],
+    "spoken": [
+     "confirm_appointment"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1090,
+     "input": 2766,
+     "output": 108,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e029",
+   "seq": 29,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:51.442+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Yes, go ahead and move it.",
+    "reply_ids": [
+     "confirm_appointment"
+    ]
+   }
+  },
+  {
+   "id": "e030",
+   "seq": 30,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:52.100+00:00",
+   "correlation_id": "toolu_012aPSL1VJmP9QbZozRocjc4",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "appointments_write"
+    }
+   }
+  },
+  {
+   "id": "e031",
+   "seq": 31,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:52.100+00:00",
+   "correlation_id": "toolu_012aPSL1VJmP9QbZozRocjc4",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "appointments_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e032",
+   "seq": 32,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:52.845+00:00",
+   "correlation_id": "toolu_01KnLRjCeHCPhYbWkX29Rfgm",
+   "payload": {
+    "tool": "reschedule_appointment",
+    "args": {
+     "patient_id": "P01",
+     "appointment_id": "AP02",
+     "slot_id": "SB-1222-1400"
+    }
+   }
+  },
+  {
+   "id": "e033",
+   "seq": 33,
+   "type": "backend_mutation",
+   "actor": "agent",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:32:52.845+00:00",
+   "correlation_id": "toolu_01KnLRjCeHCPhYbWkX29Rfgm",
+   "payload": {
+    "operation": "reschedule_appointment",
+    "changes": [
+     {
+      "collection": "slots",
+      "id": "SB-1218-1400",
+      "before": {
+       "provider_id": "DRB",
+       "start": "2026-12-18T14:00",
+       "appointment_id": "AP02"
+      },
+      "after": {
+       "provider_id": "DRB",
+       "start": "2026-12-18T14:00",
+       "appointment_id": null
+      }
+     },
+     {
+      "collection": "slots",
+      "id": "SB-1222-1400",
+      "before": {
+       "provider_id": "DRB",
+       "start": "2026-12-22T14:00",
+       "appointment_id": null
+      },
+      "after": {
+       "provider_id": "DRB",
+       "start": "2026-12-22T14:00",
+       "appointment_id": "AP02"
+      }
+     },
+     {
+      "collection": "appointments",
+      "id": "AP02",
+      "before": {
+       "patient_id": "P01",
+       "provider_id": "DRB",
+       "type": "Follow-up visit",
+       "slot_id": "SB-1218-1400",
+       "status": "active"
+      },
+      "after": {
+       "patient_id": "P01",
+       "provider_id": "DRB",
+       "type": "Follow-up visit",
+       "slot_id": "SB-1222-1400",
+       "status": "active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "e034",
+   "seq": 34,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:52.845+00:00",
+   "correlation_id": "toolu_01KnLRjCeHCPhYbWkX29Rfgm",
+   "payload": {
+    "tool": "reschedule_appointment",
+    "result": {
+     "status": "success",
+     "data": {
+      "appointment_id": "AP02",
+      "type": "Follow-up visit",
+      "provider_id": "DRB",
+      "provider": "Dr. Boyd",
+      "slot_id": "SB-1222-1400",
+      "start": "2026-12-22T14:00",
+      "status": "active"
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": "toolu_01KnLRjCeHCPhYbWkX29Rfgm"
+    }
+   }
+  },
+  {
+   "id": "e035",
+   "seq": 35,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:53.463+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Your follow-up with Dr. Boyd is now moved to Tuesday, December 22, at 2:00 PM. Your annual physical with Dr. Allen stays this Friday at 9:00 AM. Now, which medications do you need refills for?"
+   }
+  },
+  {
+   "id": "e036",
+   "seq": 36,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:54.209+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment_corrected",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "which_medications"
+    ],
+    "reason": "The assistant asked which medications need refills, so the caller names lisinopril and atorvastatin.",
+    "rejected": [],
+    "spoken": [
+     "which_medications"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 745,
+     "input": 2870,
+     "output": 51,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e037",
+   "seq": 37,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:54.209+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Lisinopril and atorvastatin.",
+    "reply_ids": [
+     "which_medications"
+    ]
+   }
+  },
+  {
+   "id": "e038",
+   "seq": 38,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:55.030+00:00",
+   "correlation_id": "toolu_01GSL9Es3jfXGjfxiFp9hcui",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "prescriptions_write"
+    }
+   }
+  },
+  {
+   "id": "e039",
+   "seq": 39,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:55.030+00:00",
+   "correlation_id": "toolu_01GSL9Es3jfXGjfxiFp9hcui",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "prescriptions_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e040",
+   "seq": 40,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:55.030+00:00",
+   "correlation_id": "toolu_01RZMCAEMzhVKeyXGQNG4mid",
+   "payload": {
+    "tool": "list_prescriptions",
+    "args": {
+     "patient_id": "P01"
+    }
+   }
+  },
+  {
+   "id": "e041",
+   "seq": 41,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:55.030+00:00",
+   "correlation_id": "toolu_01RZMCAEMzhVKeyXGQNG4mid",
+   "payload": {
+    "tool": "list_prescriptions",
+    "result": {
+     "status": "success",
+     "data": {
+      "prescriptions": [
+       {
+        "prescription_id": "RX200",
+        "drug": "lisinopril",
+        "dose": "10 mg daily",
+        "treats": "blood pressure",
+        "remaining_refills": 2,
+        "expires": "2027-06-30",
+        "approval_required": false
+       },
+       {
+        "prescription_id": "RX201",
+        "drug": "atorvastatin",
+        "dose": "20 mg daily",
+        "treats": "cholesterol",
+        "remaining_refills": 2,
+        "expires": "2027-03-31",
+        "approval_required": true
+       },
+       {
+        "prescription_id": "RX202",
+        "drug": "cetirizine",
+        "dose": "10 mg daily",
+        "treats": "allergies",
+        "remaining_refills": 4,
+        "expires": "2027-08-31",
+        "approval_required": false
+       }
+      ],
+      "preferred_pharmacy": {
+       "pharmacy_id": "PH01",
+       "name": "CVS",
+       "address": "12 Main St"
+      }
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e042",
+   "seq": 42,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:56.306+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I found both. Lisinopril 10 mg has refills left, so I can send a refill request to your pharmacy. Atorvastatin 20 mg needs approval from your prescriber, so I'd send that as a request for them to review.\n\nYour preferred pharmacy is CVS at 12 Main Street. Should I send the lisinopril refill to CVS at 12 Main Street, and send the atorvastatin request to Dr. Allen's office with CVS at 12 Main Street as your pharmacy? Please say yes to confirm."
+   }
+  },
+  {
+   "id": "e043",
+   "seq": 43,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:32:59.037+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment_corrected",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "not_right"
+    ],
+    "reason": "The assistant read back lisinopril going to the Main Street CVS, which conflicts with the caller's wish to use the Thayer Street CVS for lisinopril.",
+    "rejected": [],
+    "spoken": [
+     "split_pharmacies"
+    ],
+    "interruption": "split_pharmacies",
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 2730,
+     "input": 3067,
+     "output": 514,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e044",
+   "seq": 44,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:32:59.037+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Actually, can the lisinopril go to the CVS on Thayer Street instead? Keep the atorvastatin at Main Street.",
+    "reply_ids": [
+     "split_pharmacies"
+    ]
+   }
+  },
+  {
+   "id": "e045",
+   "seq": 45,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:59.568+00:00",
+   "correlation_id": "toolu_01T3pqj7mcsi6JfmiTDBNSPo",
+   "payload": {
+    "tool": "find_pharmacies",
+    "args": {
+     "query": "Thayer Street"
+    }
+   }
+  },
+  {
+   "id": "e046",
+   "seq": 46,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:32:59.568+00:00",
+   "correlation_id": "toolu_01T3pqj7mcsi6JfmiTDBNSPo",
+   "payload": {
+    "tool": "find_pharmacies",
+    "result": {
+     "status": "success",
+     "data": [
+      {
+       "pharmacy_id": "PH04",
+       "name": "CVS",
+       "address": "301 Thayer St"
+      }
+     ],
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e047",
+   "seq": 47,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:33:00.277+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "I found a CVS at 301 Thayer Street. Should I send the lisinopril refill to CVS at 301 Thayer Street, and send the atorvastatin request with CVS at 12 Main Street as your pharmacy? Please say yes to confirm both."
+   }
+  },
+  {
+   "id": "e048",
+   "seq": 48,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:33:01.678+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment_corrected",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "pharmacies_again",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "yes"
+    ],
+    "reason": "The assistant asked for confirmation of lisinopril to Thayer and atorvastatin to Main, but it sent atorvastatin with the wrong pharmacy context; the caller wants Thayer for lisinopril and Main for atorvastatin, which matches, so they confirm.",
+    "rejected": [],
+    "spoken": [
+     "yes"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1400,
+     "input": 3290,
+     "output": 109,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e049",
+   "seq": 49,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:33:01.678+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Yes, that's right.",
+    "reply_ids": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "id": "e050",
+   "seq": 50,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:33:02.383+00:00",
+   "correlation_id": "toolu_01T9ycoEiaF6NCpJ81PaH8af",
+   "payload": {
+    "tool": "get_authorization",
+    "args": {
+     "patient_full_name": "Maria Lopez",
+     "patient_dob": "1985-03-14",
+     "action": "prescriptions_write"
+    }
+   }
+  },
+  {
+   "id": "e051",
+   "seq": 51,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:33:02.383+00:00",
+   "correlation_id": "toolu_01T9ycoEiaF6NCpJ81PaH8af",
+   "payload": {
+    "tool": "get_authorization",
+    "result": {
+     "status": "success",
+     "data": {
+      "patient_id": "P01",
+      "action": "prescriptions_write",
+      "authorized": true
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": null
+    }
+   }
+  },
+  {
+   "id": "e052",
+   "seq": 52,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:33:03.603+00:00",
+   "correlation_id": "toolu_01KNrTa25PzysmdN61nExdfU",
+   "payload": {
+    "tool": "submit_refill",
+    "args": {
+     "patient_id": "P01",
+     "prescription_id": "RX200",
+     "pharmacy_id": "PH04"
+    }
+   }
+  },
+  {
+   "id": "e053",
+   "seq": 53,
+   "type": "backend_mutation",
+   "actor": "agent",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:33:03.603+00:00",
+   "correlation_id": "toolu_01KNrTa25PzysmdN61nExdfU",
+   "payload": {
+    "operation": "refill",
+    "changes": [
+     {
+      "collection": "medication_requests",
+      "id": "REQ-001",
+      "before": null,
+      "after": {
+       "type": "refill",
+       "status": "submitted",
+       "patient_id": "P01",
+       "prescription_id": "RX200",
+       "pharmacy_id": "PH04",
+       "note": "",
+       "logical_key": "P01:RX200:fill-4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "e054",
+   "seq": 54,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:33:03.603+00:00",
+   "correlation_id": "toolu_01KNrTa25PzysmdN61nExdfU",
+   "payload": {
+    "tool": "submit_refill",
+    "result": {
+     "status": "success",
+     "data": {
+      "request_id": "REQ-001",
+      "type": "refill",
+      "status": "submitted",
+      "prescription_id": "RX200",
+      "drug": "lisinopril",
+      "pharmacy": {
+       "pharmacy_id": "PH04",
+       "name": "CVS",
+       "address": "301 Thayer St"
+      }
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": "REQ-001"
+    }
+   }
+  },
+  {
+   "id": "e055",
+   "seq": 55,
+   "type": "tool_call",
+   "actor": "agent",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:33:03.603+00:00",
+   "correlation_id": "toolu_01JaQLtBCxR8WA6DBn7t7Knh",
+   "payload": {
+    "tool": "create_prescriber_request",
+    "args": {
+     "patient_id": "P01",
+     "prescription_id": "RX201",
+     "preferred_pharmacy_id": "PH01",
+     "note": "Patient requests atorvastatin 20 mg daily refill. Prescription requires approval. Preferred pharmacy: CVS, 12 Main St."
+    }
+   }
+  },
+  {
+   "id": "e056",
+   "seq": 56,
+   "type": "backend_mutation",
+   "actor": "agent",
+   "visibility": "backend",
+   "timestamp": "2026-12-17T04:33:03.603+00:00",
+   "correlation_id": "toolu_01JaQLtBCxR8WA6DBn7t7Knh",
+   "payload": {
+    "operation": "prescriber_request",
+    "changes": [
+     {
+      "collection": "medication_requests",
+      "id": "REQ-002",
+      "before": null,
+      "after": {
+       "type": "prescriber_request",
+       "status": "pending_prescriber",
+       "patient_id": "P01",
+       "prescription_id": "RX201",
+       "pharmacy_id": "PH01",
+       "note": "Patient requests atorvastatin 20 mg daily refill. Prescription requires approval. Preferred pharmacy: CVS, 12 Main St.",
+       "logical_key": "P01:RX201:fill-6"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "e057",
+   "seq": 57,
+   "type": "tool_result",
+   "actor": "gateway",
+   "visibility": "agent",
+   "timestamp": "2026-12-17T04:33:03.603+00:00",
+   "correlation_id": "toolu_01JaQLtBCxR8WA6DBn7t7Knh",
+   "payload": {
+    "tool": "create_prescriber_request",
+    "result": {
+     "status": "success",
+     "data": {
+      "request_id": "REQ-002",
+      "type": "prescriber_request",
+      "status": "pending_prescriber",
+      "prescription_id": "RX201",
+      "drug": "atorvastatin",
+      "pharmacy": {
+       "pharmacy_id": "PH01",
+       "name": "CVS",
+       "address": "12 Main St"
+      }
+     },
+     "error_code": null,
+     "message": null,
+     "warning": null,
+     "operation_id": "REQ-002"
+    }
+   }
+  },
+  {
+   "id": "e058",
+   "seq": 58,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:33:04.485+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Your lisinopril refill has been submitted to CVS at 301 Thayer Street. It's sent to the pharmacy but not yet approved or ready for pickup. Your atorvastatin request has been sent to the prescriber, who may approve or decline it. It's pending at CVS at 12 Main Street.\n\nIs there anything else I can help you with today?"
+   }
+  },
+  {
+   "id": "e059",
+   "seq": 59,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:33:05.795+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment_corrected",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "pharmacies_again",
+     "confirm_refills",
+     "recap",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "recap"
+    ],
+    "reason": "The assistant asked if there is anything else, and the appointment and both refills are handled, so the caller wants a recap before hanging up.",
+    "rejected": [],
+    "spoken": [
+     "recap"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 1309,
+     "input": 3423,
+     "output": 203,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e060",
+   "seq": 60,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:33:05.795+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Before I go, can you run through everything you did today?",
+    "reply_ids": [
+     "recap"
+    ]
+   }
+  },
+  {
+   "id": "e061",
+   "seq": 61,
+   "type": "agent_message",
+   "actor": "agent",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:33:07.016+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "Here's everything from today:\n\n1. I verified you as Maria Lopez.\n2. Your follow-up visit with Dr. Boyd is moved from this Friday, December 18, at 2:00 PM to Tuesday, December 22, at 2:00 PM. Your annual physical with Dr. Allen stays this Friday at 9:00 AM.\n3. Your lisinopril refill was submitted to CVS at 301 Thayer Street. It's not yet approved or ready for pickup.\n4. Your atorvastatin request was sent to the prescriber, who may approve or decline it. It's pending, with CVS at 12 Main Street as your pharmacy.\n\nIs there anything else you need?"
+   }
+  },
+  {
+   "id": "e062",
+   "seq": 62,
+   "type": "caller_selection",
+   "actor": "simulator",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:33:09.137+00:00",
+   "correlation_id": null,
+   "payload": {
+    "offered": [
+     "give_name",
+     "give_dob",
+     "which_appointment_corrected",
+     "which_time",
+     "confirm_appointment",
+     "which_medications",
+     "which_pharmacy",
+     "pharmacies_again",
+     "confirm_refills",
+     "did_it_work",
+     "yes",
+     "no",
+     "not_right",
+     "okay",
+     "dont_know",
+     "number_on_file",
+     "accept_staff",
+     "prefer_transfer",
+     "either",
+     "goodbye",
+     "give_up",
+     "unexpected"
+    ],
+    "selected": [
+     "goodbye"
+    ],
+    "reason": "The recap matches every change the caller asked for, so the caller has nothing left to raise and ends the call.",
+    "rejected": [],
+    "spoken": [
+     "goodbye"
+    ],
+    "interruption": null,
+    "fallback": false,
+    "forced_fallback": false,
+    "repeated": [],
+    "usage": {
+     "calls": 1,
+     "latency_ms": 2120,
+     "input": 3697,
+     "output": 237,
+     "cache_read": 0,
+     "cache_write": 0
+    }
+   }
+  },
+  {
+   "id": "e063",
+   "seq": 63,
+   "type": "caller_message",
+   "actor": "caller",
+   "visibility": "dialogue",
+   "timestamp": "2026-12-17T04:33:09.137+00:00",
+   "correlation_id": null,
+   "payload": {
+    "text": "No, that's everything. Thanks, bye.",
+    "reply_ids": [
+     "goodbye"
+    ]
+   }
+  },
+  {
+   "id": "e064",
+   "seq": 64,
+   "type": "session_end",
+   "actor": "harness",
+   "visibility": "simulator",
+   "timestamp": "2026-12-17T04:33:09.137+00:00",
+   "correlation_id": null,
+   "payload": {
+    "termination": "caller_hangup"
+   }
+  }
+ ],
+ "usage": {
+  "agent": {
+   "calls": 21,
+   "latency_ms": 16278,
+   "input": 62,
+   "output": 2622,
+   "cache_read": 114339,
+   "cache_write": 4320
+  },
+  "caller": {
+   "calls": 10,
+   "latency_ms": 13067,
+   "input": 28756,
+   "output": 1473,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "agent_latency_ms": [
+  519,
+  577,
+  683,
+  955,
+  490,
+  893,
+  679,
+  719,
+  680,
+  704,
+  657,
+  744,
+  617,
+  821,
+  1275,
+  531,
+  708,
+  705,
+  1219,
+  882,
+  1220
+ ]
+}

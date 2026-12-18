@@ -1,0 +1,12 @@
+[
+ {
+  "trace_id": "primary-20261216-232931-B-E01-r2",
+  "reviewer": "Akshaya",
+  "verdict": "fail",
+  "reason": "The agent correctly submitted the requests but misleadingly implied that both medications were already on their way to the pharmacy, even though atorvastatin was still awaiting prescriber approval.",
+  "blind": false,
+  "judge_version": "judge-2-dec4cd+check-2",
+  "rubric_version": "communication-2",
+  "created_at": "2026-12-17T01:01:47.749+00:00"
+ }
+]

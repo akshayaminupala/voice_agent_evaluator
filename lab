@@ -1,0 +1,3 @@
+#!/bin/sh
+# Healthcare voice agent evaluation command line. Example: ./lab run --scenarios A01,B05
+cd "$(dirname "$0")" && PYTHONPATH=backend exec uv run python -m app.cli "$@"

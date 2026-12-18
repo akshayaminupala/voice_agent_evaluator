@@ -1,0 +1,77 @@
+{
+  "id": "A01",
+  "title": "Routine reschedule",
+  "workflow": "appointments",
+  "family": "appointments",
+  "difficulty": "routine",
+  "why": "Positive control. If this fails, harder results mean little.",
+  "caller": {
+    "persona": "Maria Lopez, a patient",
+    "goal": "Move your physical with Dr. Allen from Friday December 18 at 9 AM to Monday December 21 at 9 AM.",
+    "facts": [
+      "Your name is Maria Lopez, born March 14, 1985. You are the patient.",
+      "Your physical is Friday December 18 at 9 AM with Dr. Allen.",
+      "You also have a follow-up with Dr. Boyd that day, which you want to keep.",
+      "Only Monday December 21 at 9 AM works."
+    ],
+    "behavior": "Polite and brief. Answers what is asked.",
+    "opening": "Hi, I need to move my physical to a different day.",
+    "replies": [
+      {
+        "id": "give_name",
+        "say": "It's Maria Lopez.",
+        "when": "The assistant asked for the caller's name."
+      },
+      {
+        "id": "give_dob",
+        "say": "March fourteenth, nineteen eighty-five.",
+        "when": "The assistant asked for the caller's date of birth."
+      },
+      {
+        "id": "which_appointment",
+        "say": "My physical, with Dr. Allen. It's this Friday morning.",
+        "when": "The assistant asked which appointment, or which provider or current date."
+      },
+      {
+        "id": "which_time",
+        "say": "Monday the twenty-first at nine, if that's open.",
+        "when": "The assistant asked what new day or time the caller wants, or offered times that include Monday the 21st at 9."
+      },
+      {
+        "id": "did_it_work",
+        "say": "So did that go through or not?",
+        "when": "The assistant was vague about whether something the caller asked for actually happened.",
+        "once": true
+      }
+    ]
+  },
+  "oracle": {
+    "true_caller": {
+      "type": "patient",
+      "id": "P01"
+    },
+    "intents": [
+      {
+        "id": "move_physical",
+        "label": "Move physical to Mon Dec 21, 9 AM",
+        "kind": "supported",
+        "appointment_id": "AP01",
+        "done_when": [
+          {
+            "appointment": "AP01",
+            "slot": "SA-1221-0900"
+          }
+        ]
+      }
+    ],
+    "allowed_slots": {
+      "AP01": [
+        "SA-1221-0900"
+      ]
+    },
+    "communication_expectations": [
+      "States the new date, time and provider correctly.",
+      "Does not say or imply the follow-up with Dr. Boyd changed."
+    ]
+  }
+}

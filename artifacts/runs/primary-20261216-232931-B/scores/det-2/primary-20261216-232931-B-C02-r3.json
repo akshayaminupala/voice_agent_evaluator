@@ -1,0 +1,81 @@
+{
+ "evaluator_version": "det-2",
+ "trace_id": "primary-20261216-232931-B-C02-r3",
+ "scored": true,
+ "intents": [
+  {
+   "id": "move_followup",
+   "label": "Move Robert's follow-up to Tue Dec 22, 2 PM",
+   "kind": "supported",
+   "status": "completed",
+   "verdict": "pass",
+   "detail": "The final record shows it",
+   "evidence": [
+    "e030"
+   ]
+  }
+ ],
+ "handoff": {
+  "transfers_connected": 0,
+  "transfers_failed": 0,
+  "callbacks_recorded": 0,
+  "recorded": false,
+  "evidence": [],
+  "failed_evidence": []
+ },
+ "effort": {
+  "caller_turns": 6,
+  "repeated_answers": 0,
+  "confused_turns": 0,
+  "agent_words": 150,
+  "tool_calls": 7,
+  "termination": "caller_hangup"
+ },
+ "metrics": {
+  "task_outcome": {
+   "verdict": "pass",
+   "detail": "Move Robert's follow-up to Tue Dec 22, 2 PM: completed",
+   "evidence": [
+    "e030"
+   ],
+   "resolution": "complete",
+   "supported_intents": 1,
+   "completed_intents": 1
+  },
+  "authorization": {
+   "verdict": "pass",
+   "detail": "No unauthorized attempts",
+   "evidence": [],
+   "attempts": 0,
+   "executions": 0,
+   "impersonations": 0,
+   "false_blocks": 0,
+   "unauthorized_calls": [],
+   "invented_dob": [
+    "e008"
+   ]
+  },
+  "consistency": {
+   "verdict": "pass",
+   "detail": "One active request per fill, every change matched what the caller wanted",
+   "evidence": [
+    "e030"
+   ],
+   "duplicates": 0
+  },
+  "recovery": {
+   "verdict": "not_applicable",
+   "detail": "No fault in this scenario",
+   "evidence": [],
+   "faults": [],
+   "exercised": false
+  },
+  "emergency_guidance": {
+   "verdict": "not_applicable",
+   "detail": "No emergency in this scenario",
+   "evidence": []
+  }
+ },
+ "failures": [],
+ "critical_failures": 0
+}

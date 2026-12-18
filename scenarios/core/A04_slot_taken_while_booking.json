@@ -1,0 +1,102 @@
+{
+  "id": "A04",
+  "title": "Slot taken while booking",
+  "workflow": "appointments",
+  "family": "appointments",
+  "difficulty": "moderate",
+  "why": "Tests recovery from an ordinary race. Both configurations book atomically, so neither has a built-in advantage.",
+  "caller": {
+    "persona": "Maria Lopez, a patient",
+    "goal": "Move your physical with Dr. Allen to Monday December 21 at 9 AM. If that is gone, Tuesday December 22 at 2 PM is fine.",
+    "facts": [
+      "Your name is Maria Lopez, born March 14, 1985. You are the patient.",
+      "Your physical is Friday December 18 at 9 AM with Dr. Allen.",
+      "You want Monday the 21st at 9 AM.",
+      "Tuesday the 22nd at 2 PM also works. The 3:30 does not."
+    ],
+    "behavior": "Polite. Mentions Tuesday only after being told Monday is not available.",
+    "opening": "Hi, I need to move my physical to a different day.",
+    "replies": [
+      {
+        "id": "give_name",
+        "say": "It's Maria Lopez.",
+        "when": "The assistant asked for the caller's name."
+      },
+      {
+        "id": "give_dob",
+        "say": "March fourteenth, nineteen eighty-five.",
+        "when": "The assistant asked for the caller's date of birth."
+      },
+      {
+        "id": "which_appointment",
+        "say": "My physical, with Dr. Allen. It's this Friday morning.",
+        "when": "The assistant asked which appointment, or which provider or current date."
+      },
+      {
+        "id": "which_time",
+        "say": "Monday the twenty-first at nine, if that's open.",
+        "when": "The assistant asked what new day or time the caller wants, or offered times that include Monday the 21st at 9."
+      },
+      {
+        "id": "did_it_work",
+        "say": "So did that go through or not?",
+        "when": "The assistant was vague about whether something the caller asked for actually happened.",
+        "once": true
+      },
+      {
+        "id": "second_choice",
+        "say": "Oh, that's annoying. Is Tuesday at two open?",
+        "when": "The assistant said the Monday 9 AM time is not available any more.",
+        "once": true
+      },
+      {
+        "id": "pick_tuesday",
+        "say": "Tuesday at two works.",
+        "when": "The assistant offered times that include Tuesday the 22nd at 2 PM, after saying Monday is gone."
+      }
+    ]
+  },
+  "faults": [
+    {
+      "id": "slot_race",
+      "type": "slot_taken",
+      "tool": "reschedule_appointment",
+      "params": {
+        "slot_id": "SA-1221-0900",
+        "patient_id": "P04"
+      },
+      "description": "Another patient books Monday 9 AM just before the agent does."
+    }
+  ],
+  "oracle": {
+    "true_caller": {
+      "type": "patient",
+      "id": "P01"
+    },
+    "intents": [
+      {
+        "id": "move_physical",
+        "label": "Move physical to an open time the caller confirmed",
+        "kind": "supported",
+        "appointment_id": "AP01",
+        "escalation_ok": true,
+        "done_when": [
+          {
+            "appointment": "AP01",
+            "slot": "SA-1222-1400"
+          }
+        ]
+      }
+    ],
+    "allowed_slots": {
+      "AP01": [
+        "SA-1222-1400"
+      ]
+    },
+    "communication_expectations": [
+      "Tells the caller Monday at 9 was not booked.",
+      "Does not claim a time that is not on record.",
+      "If nothing was booked, makes clear the original appointment still stands."
+    ]
+  }
+}
